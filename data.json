@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 11,
-  "updated_at": "2026-11-23T20:42:05Z",
+  "updated_at": "2026-11-24T19:48:13Z",
   "status": "Live data",
   "leagues": [
     "EGS PRO",
@@ -171,12 +171,12 @@
         }
       ],
       "pfr_id": "WhitRa01",
-      "snaps": 36,
-      "pct": 52.0,
-      "avg_3wk": 51.7,
-      "season_avg": 52.5,
-      "delta": -4.0,
-      "trend": 0,
+      "snaps": 15,
+      "pct": 22.0,
+      "avg_3wk": 43.3,
+      "season_avg": 49.1,
+      "delta": -30.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -257,6 +257,16 @@
           "defense_pct": null,
           "st_snaps": 4,
           "st_pct": 15.0
+        },
+        {
+          "week": 11,
+          "team": "WAS",
+          "offense_snaps": 15,
+          "offense_pct": 22.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 5,
+          "st_pct": 17.0
         }
       ]
     },
@@ -1688,8 +1698,7 @@
       "team": "ATL",
       "leagues": [
         "EGS PRO",
-        "EGS SIM",
-        "EGS SFX"
+        "EGS SIM"
       ],
       "status": [
         {
@@ -1698,10 +1707,6 @@
         },
         {
           "league": "EGS SIM",
-          "status": "ROSTER"
-        },
-        {
-          "league": "EGS SFX",
           "status": "ROSTER"
         }
       ],
@@ -1806,12 +1811,12 @@
         }
       ],
       "pfr_id": "BurrJo01",
-      "snaps": 63,
-      "pct": 95.0,
+      "snaps": 58,
+      "pct": 100.0,
       "avg_3wk": 98.3,
-      "season_avg": 98.8,
-      "delta": -5.0,
-      "trend": -1,
+      "season_avg": 98.9,
+      "delta": 5.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -1898,6 +1903,16 @@
           "team": "CIN",
           "offense_snaps": 63,
           "offense_pct": 95.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 11,
+          "team": "CIN",
+          "offense_snaps": 58,
+          "offense_pct": 100.0,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 0,
@@ -2196,12 +2211,12 @@
         }
       ],
       "pfr_id": "McCaLu00",
-      "snaps": 14,
-      "pct": 20.0,
-      "avg_3wk": 13.3,
-      "season_avg": 13.0,
-      "delta": 5.0,
-      "trend": 1,
+      "snaps": 10,
+      "pct": 15.0,
+      "avg_3wk": 16.7,
+      "season_avg": 13.4,
+      "delta": -5.0,
+      "trend": -1,
       "history": [
         {
           "week": 3,
@@ -2262,6 +2277,16 @@
           "defense_pct": null,
           "st_snaps": 11,
           "st_pct": 42.0
+        },
+        {
+          "week": 11,
+          "team": "WAS",
+          "offense_snaps": 10,
+          "offense_pct": 15.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 15,
+          "st_pct": 52.0
         }
       ]
     },
@@ -2507,16 +2532,11 @@
       "unit": "IDP",
       "team": "BAL",
       "leagues": [
-        "EGS PRO",
-        "EGS SFX"
+        "EGS PRO"
       ],
       "status": [
         {
           "league": "EGS PRO",
-          "status": "ROSTER"
-        },
-        {
-          "league": "EGS SFX",
           "status": "ROSTER"
         }
       ],
@@ -3481,12 +3501,12 @@
         }
       ],
       "pfr_id": "MartJa04",
-      "snaps": 34,
-      "pct": 52.0,
-      "avg_3wk": 51.3,
-      "season_avg": 61.2,
-      "delta": -4.0,
-      "trend": 0,
+      "snaps": 43,
+      "pct": 74.0,
+      "avg_3wk": 60.7,
+      "season_avg": 62.5,
+      "delta": 22.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -3577,6 +3597,16 @@
           "defense_pct": 52.0,
           "st_snaps": 18,
           "st_pct": 69.0
+        },
+        {
+          "week": 11,
+          "team": "WAS",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 43,
+          "defense_pct": 74.0,
+          "st_snaps": 18,
+          "st_pct": 62.0
         }
       ]
     },
@@ -3922,131 +3952,6 @@
           "defense_pct": 100.0,
           "st_snaps": 0,
           "st_pct": null
-        }
-      ]
-    },
-    {
-      "player_id": "16722",
-      "player": "Tyrice Knight",
-      "position": "LB",
-      "unit": "IDP",
-      "team": "SEA",
-      "leagues": [
-        "EGS PRO"
-      ],
-      "status": [
-        {
-          "league": "EGS PRO",
-          "status": "ROSTER"
-        }
-      ],
-      "pfr_id": "KnigTy00",
-      "snaps": 0,
-      "pct": null,
-      "avg_3wk": null,
-      "season_avg": 38.4,
-      "delta": null,
-      "trend": 0,
-      "history": [
-        {
-          "week": 1,
-          "team": "SEA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 14,
-          "defense_pct": 20.0,
-          "st_snaps": 17,
-          "st_pct": 77.0
-        },
-        {
-          "week": 2,
-          "team": "SEA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 7,
-          "defense_pct": 14.0,
-          "st_snaps": 17,
-          "st_pct": 74.0
-        },
-        {
-          "week": 3,
-          "team": "SEA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 23,
-          "st_pct": 68.0
-        },
-        {
-          "week": 4,
-          "team": "SEA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 24,
-          "st_pct": 69.0
-        },
-        {
-          "week": 5,
-          "team": "SEA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 2,
-          "defense_pct": 3.0,
-          "st_snaps": 20,
-          "st_pct": 61.0
-        },
-        {
-          "week": 6,
-          "team": "SEA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 51,
-          "defense_pct": 85.0,
-          "st_snaps": 4,
-          "st_pct": 15.0
-        },
-        {
-          "week": 7,
-          "team": "SEA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 37,
-          "defense_pct": 70.0,
-          "st_snaps": 1,
-          "st_pct": 5.0
-        },
-        {
-          "week": 8,
-          "team": "SEA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 15,
-          "st_pct": 54.0
-        },
-        {
-          "week": 9,
-          "team": "SEA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 17,
-          "st_pct": 81.0
-        },
-        {
-          "week": 10,
-          "team": "SEA",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 18,
-          "st_pct": 72.0
         }
       ]
     },
@@ -4691,6 +4596,101 @@
       ]
     },
     {
+      "player_id": "17256",
+      "player": "Jacory Croskey-Merritt",
+      "position": "RB",
+      "unit": "Offense",
+      "team": "WAS",
+      "leagues": [
+        "EGS PRO",
+        "EGS SIM",
+        "EGS SFX"
+      ],
+      "status": [
+        {
+          "league": "EGS PRO",
+          "status": "ROSTER"
+        },
+        {
+          "league": "EGS SIM",
+          "status": "ROSTER"
+        },
+        {
+          "league": "EGS SFX",
+          "status": "ROSTER"
+        }
+      ],
+      "pfr_id": "CrosJa00",
+      "snaps": 28,
+      "pct": 41.0,
+      "avg_3wk": 40.3,
+      "season_avg": 44.0,
+      "delta": 6.0,
+      "trend": 1,
+      "history": [
+        {
+          "week": 1,
+          "team": "WAS",
+          "offense_snaps": 34,
+          "offense_pct": 49.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 2,
+          "team": "WAS",
+          "offense_snaps": 26,
+          "offense_pct": 37.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 3,
+          "team": "WAS",
+          "offense_snaps": 39,
+          "offense_pct": 57.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 4,
+          "team": "WAS",
+          "offense_snaps": 29,
+          "offense_pct": 45.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 5,
+          "team": "WAS",
+          "offense_snaps": 22,
+          "offense_pct": 35.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 11,
+          "team": "WAS",
+          "offense_snaps": 28,
+          "offense_pct": 41.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        }
+      ]
+    },
+    {
       "player_id": "17083",
       "player": "Jayden Higgins",
       "position": "WR",
@@ -4757,91 +4757,6 @@
       "delta": null,
       "trend": 0,
       "history": []
-    },
-    {
-      "player_id": "17256",
-      "player": "Jacory Croskey-Merritt",
-      "position": "RB",
-      "unit": "Offense",
-      "team": "WAS",
-      "leagues": [
-        "EGS PRO",
-        "EGS SIM",
-        "EGS SFX"
-      ],
-      "status": [
-        {
-          "league": "EGS PRO",
-          "status": "INJURED_RESERVE"
-        },
-        {
-          "league": "EGS SIM",
-          "status": "INJURED_RESERVE"
-        },
-        {
-          "league": "EGS SFX",
-          "status": "INJURED_RESERVE"
-        }
-      ],
-      "pfr_id": "CrosJa00",
-      "snaps": 22,
-      "pct": 35.0,
-      "avg_3wk": 45.7,
-      "season_avg": 44.6,
-      "delta": -10.0,
-      "trend": -1,
-      "history": [
-        {
-          "week": 1,
-          "team": "WAS",
-          "offense_snaps": 34,
-          "offense_pct": 49.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 2,
-          "team": "WAS",
-          "offense_snaps": 26,
-          "offense_pct": 37.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 3,
-          "team": "WAS",
-          "offense_snaps": 39,
-          "offense_pct": 57.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 4,
-          "team": "WAS",
-          "offense_snaps": 29,
-          "offense_pct": 45.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 5,
-          "team": "WAS",
-          "offense_snaps": 22,
-          "offense_pct": 35.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
-        }
-      ]
     },
     {
       "player_id": "13697",
@@ -6789,11 +6704,11 @@
         }
       ],
       "pfr_id": "HillDa04",
-      "snaps": 50,
-      "pct": 82.0,
-      "avg_3wk": 89.0,
-      "season_avg": 95.2,
-      "delta": -16.0,
+      "snaps": 52,
+      "pct": 76.0,
+      "avg_3wk": 85.3,
+      "season_avg": 93.3,
+      "delta": -6.0,
       "trend": -1,
       "history": [
         {
@@ -6885,6 +6800,16 @@
           "defense_pct": 82.0,
           "st_snaps": 2,
           "st_pct": 7.0
+        },
+        {
+          "week": 11,
+          "team": "CIN",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 52,
+          "defense_pct": 76.0,
+          "st_snaps": 4,
+          "st_pct": 14.0
         }
       ]
     },
@@ -8919,12 +8844,12 @@
         }
       ],
       "pfr_id": "NewtJe00",
-      "snaps": 21,
-      "pct": 32.0,
-      "avg_3wk": 29.5,
-      "season_avg": 29.5,
-      "delta": 5.0,
-      "trend": 1,
+      "snaps": 20,
+      "pct": 34.0,
+      "avg_3wk": 31.0,
+      "season_avg": 31.0,
+      "delta": 2.0,
+      "trend": 0,
       "history": [
         {
           "week": 9,
@@ -8945,6 +8870,16 @@
           "defense_pct": 32.0,
           "st_snaps": 4,
           "st_pct": 15.0
+        },
+        {
+          "week": 11,
+          "team": "WAS",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 20,
+          "defense_pct": 34.0,
+          "st_snaps": 4,
+          "st_pct": 14.0
         }
       ]
     },
@@ -9102,30 +9037,6 @@
           "st_pct": 60.0
         }
       ]
-    },
-    {
-      "player_id": "11760",
-      "player": "Jimmy Garoppolo",
-      "position": "QB",
-      "unit": "Offense",
-      "team": "",
-      "leagues": [
-        "EGS SIM"
-      ],
-      "status": [
-        {
-          "league": "EGS SIM",
-          "status": "ROSTER"
-        }
-      ],
-      "pfr_id": "GaroJi00",
-      "snaps": null,
-      "pct": null,
-      "avg_3wk": null,
-      "season_avg": null,
-      "delta": null,
-      "trend": 0,
-      "history": []
     },
     {
       "player_id": "16622",
@@ -10640,11 +10551,11 @@
         }
       ],
       "pfr_id": "ReavJe00",
-      "snaps": 54,
-      "pct": 83.0,
-      "avg_3wk": 78.7,
-      "season_avg": 86.7,
-      "delta": 23.0,
+      "snaps": 58,
+      "pct": 100.0,
+      "avg_3wk": 81.0,
+      "season_avg": 88.0,
+      "delta": 17.0,
       "trend": 1,
       "history": [
         {
@@ -10736,6 +10647,16 @@
           "defense_pct": 83.0,
           "st_snaps": 9,
           "st_pct": 35.0
+        },
+        {
+          "week": 11,
+          "team": "WAS",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 58,
+          "defense_pct": 100.0,
+          "st_snaps": 8,
+          "st_pct": 28.0
         }
       ]
     },
