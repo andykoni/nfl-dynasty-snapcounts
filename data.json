@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 11,
-  "updated_at": "2026-11-24T19:48:13Z",
+  "updated_at": "2026-11-25T18:54:12Z",
   "status": "Live data",
   "leagues": [
     "EGS PRO",
@@ -2193,16 +2193,11 @@
       "team": "WAS",
       "leagues": [
         "EGS PRO",
-        "EGS SIM",
         "MLS Dynasty League"
       ],
       "status": [
         {
           "league": "EGS PRO",
-          "status": "ROSTER"
-        },
-        {
-          "league": "EGS SIM",
           "status": "ROSTER"
         },
         {
@@ -7339,101 +7334,6 @@
       ]
     },
     {
-      "player_id": "15823",
-      "player": "Christian Harris",
-      "position": "LB",
-      "unit": "IDP",
-      "team": "ATL",
-      "leagues": [
-        "EGS SIM"
-      ],
-      "status": [
-        {
-          "league": "EGS SIM",
-          "status": "ROSTER"
-        }
-      ],
-      "pfr_id": "HarrCh06",
-      "snaps": 7,
-      "pct": 11.0,
-      "avg_3wk": 11.0,
-      "season_avg": 8.5,
-      "delta": null,
-      "trend": 0,
-      "history": [
-        {
-          "week": 2,
-          "team": "ATL",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 4,
-          "defense_pct": 6.0,
-          "st_snaps": 13,
-          "st_pct": 54.0
-        },
-        {
-          "week": 3,
-          "team": "ATL",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 14,
-          "st_pct": 56.0
-        },
-        {
-          "week": 4,
-          "team": "ATL",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 13,
-          "st_pct": 42.0
-        },
-        {
-          "week": 7,
-          "team": "ATL",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 11,
-          "st_pct": 48.0
-        },
-        {
-          "week": 8,
-          "team": "ATL",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 6,
-          "st_pct": 29.0
-        },
-        {
-          "week": 9,
-          "team": "ATL",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 9,
-          "st_pct": 35.0
-        },
-        {
-          "week": 10,
-          "team": "ATL",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 7,
-          "defense_pct": 11.0,
-          "st_snaps": 13,
-          "st_pct": 39.0
-        }
-      ]
-    },
-    {
       "player_id": "12741",
       "player": "Chris Jones",
       "position": "DT",
@@ -8880,41 +8780,6 @@
           "defense_pct": 34.0,
           "st_snaps": 4,
           "st_pct": 14.0
-        }
-      ]
-    },
-    {
-      "player_id": "9207",
-      "player": "Josh Johnson",
-      "position": "QB",
-      "unit": "Offense",
-      "team": "ARI",
-      "leagues": [
-        "EGS SIM"
-      ],
-      "status": [
-        {
-          "league": "EGS SIM",
-          "status": "ROSTER"
-        }
-      ],
-      "pfr_id": "JohnJo05",
-      "snaps": 56,
-      "pct": 100.0,
-      "avg_3wk": 100.0,
-      "season_avg": 100.0,
-      "delta": null,
-      "trend": 0,
-      "history": [
-        {
-          "week": 11,
-          "team": "ARI",
-          "offense_snaps": 56,
-          "offense_pct": 100.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
         }
       ]
     },
