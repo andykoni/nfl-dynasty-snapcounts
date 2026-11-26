@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "week": 11,
-  "updated_at": "2026-11-25T18:54:12Z",
+  "week": 12,
+  "updated_at": "2026-11-26T18:43:28Z",
   "status": "Live data",
   "leagues": [
     "EGS PRO",
@@ -1601,12 +1601,12 @@
         }
       ],
       "pfr_id": "ParkCo02",
-      "snaps": 53,
-      "pct": 70.0,
-      "avg_3wk": 70.7,
-      "season_avg": 66.2,
-      "delta": -3.0,
-      "trend": 0,
+      "snaps": 65,
+      "pct": 83.0,
+      "avg_3wk": 75.3,
+      "season_avg": 68.1,
+      "delta": 13.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -1687,6 +1687,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 12,
+          "team": "LA",
+          "offense_snaps": 65,
+          "offense_pct": 83.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 6,
+          "st_pct": 24.0
         }
       ]
     },
@@ -3371,11 +3381,11 @@
         }
       ],
       "pfr_id": "MumpKo00",
-      "snaps": 48,
-      "pct": 63.0,
-      "avg_3wk": 52.3,
-      "season_avg": 44.9,
-      "delta": 19.0,
+      "snaps": 70,
+      "pct": 90.0,
+      "avg_3wk": 65.7,
+      "season_avg": 49.0,
+      "delta": 27.0,
       "trend": 1,
       "history": [
         {
@@ -3473,6 +3483,16 @@
           "team": "LA",
           "offense_snaps": 48,
           "offense_pct": 63.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 12,
+          "team": "LA",
+          "offense_snaps": 70,
+          "offense_pct": 90.0,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 0,
@@ -8224,11 +8244,11 @@
         }
       ],
       "pfr_id": "WillEv00",
-      "snaps": 69,
+      "snaps": 78,
       "pct": 100.0,
       "avg_3wk": 99.0,
       "season_avg": 99.7,
-      "delta": 3.0,
+      "delta": 0.0,
       "trend": 0,
       "history": [
         {
@@ -8330,6 +8350,16 @@
           "defense_pct": 100.0,
           "st_snaps": 9,
           "st_pct": 35.0
+        },
+        {
+          "week": 12,
+          "team": "GB",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 78,
+          "defense_pct": 100.0,
+          "st_snaps": 10,
+          "st_pct": 40.0
         }
       ]
     },
@@ -8354,12 +8384,12 @@
         }
       ],
       "pfr_id": "WillSa01",
-      "snaps": 20,
-      "pct": 36.0,
-      "avg_3wk": 46.3,
-      "season_avg": 50.4,
-      "delta": -12.0,
-      "trend": -1,
+      "snaps": 35,
+      "pct": 76.0,
+      "avg_3wk": 53.3,
+      "season_avg": 54.7,
+      "delta": 40.0,
+      "trend": 1,
       "history": [
         {
           "week": 6,
@@ -8410,6 +8440,16 @@
           "defense_pct": null,
           "st_snaps": 4,
           "st_pct": 15.0
+        },
+        {
+          "week": 12,
+          "team": "GB",
+          "offense_snaps": 35,
+          "offense_pct": 76.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -8902,6 +8942,30 @@
           "st_pct": 60.0
         }
       ]
+    },
+    {
+      "player_id": "17834",
+      "player": "Hurleman, Max",
+      "position": "WR",
+      "unit": "Offense",
+      "team": "",
+      "leagues": [
+        "EGS SIM"
+      ],
+      "status": [
+        {
+          "league": "EGS SIM",
+          "status": "ROSTER"
+        }
+      ],
+      "pfr_id": "nan",
+      "snaps": null,
+      "pct": null,
+      "avg_3wk": null,
+      "season_avg": null,
+      "delta": null,
+      "trend": 0,
+      "history": []
     },
     {
       "player_id": "16622",
@@ -11091,121 +11155,6 @@
       ]
     },
     {
-      "player_id": "15866",
-      "player": "Cordale Flott",
-      "position": "CB",
-      "unit": "IDP",
-      "team": "TEN",
-      "leagues": [
-        "EGS SFX"
-      ],
-      "status": [
-        {
-          "league": "EGS SFX",
-          "status": "ROSTER"
-        }
-      ],
-      "pfr_id": "FlotCo00",
-      "snaps": 35,
-      "pct": 54.0,
-      "avg_3wk": 84.7,
-      "season_avg": 88.9,
-      "delta": -46.0,
-      "trend": -1,
-      "history": [
-        {
-          "week": 1,
-          "team": "TEN",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 66,
-          "defense_pct": 99.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 3,
-          "team": "TEN",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 64,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 4,
-          "team": "TEN",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 64,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 5,
-          "team": "TEN",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 31,
-          "defense_pct": 47.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 6,
-          "team": "TEN",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 83,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 7,
-          "team": "TEN",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 70,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 8,
-          "team": "TEN",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 74,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 10,
-          "team": "TEN",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 73,
-          "defense_pct": 100.0,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 11,
-          "team": "TEN",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 35,
-          "defense_pct": 54.0,
-          "st_snaps": 0,
-          "st_pct": null
-        }
-      ]
-    },
-    {
       "player_id": "16215",
       "player": "Luke Musgrave",
       "position": "TE",
@@ -12645,12 +12594,12 @@
         }
       ],
       "pfr_id": "FiskBr00",
-      "snaps": 20,
-      "pct": 57.0,
-      "avg_3wk": 69.3,
-      "season_avg": 58.3,
-      "delta": -20.0,
-      "trend": -1,
+      "snaps": 27,
+      "pct": 59.0,
+      "avg_3wk": 64.3,
+      "season_avg": 58.4,
+      "delta": 2.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -12751,6 +12700,16 @@
           "defense_pct": 57.0,
           "st_snaps": 2,
           "st_pct": 9.0
+        },
+        {
+          "week": 12,
+          "team": "LA",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 27,
+          "defense_pct": 59.0,
+          "st_snaps": 4,
+          "st_pct": 16.0
         }
       ]
     },
