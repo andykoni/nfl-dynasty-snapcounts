@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 13,
-  "updated_at": "2026-12-07T22:17:10Z",
+  "updated_at": "2026-12-08T21:00:45Z",
   "status": "Live data",
   "leagues": [
     "EGS PRO",
@@ -5015,10 +5015,10 @@
         }
       ],
       "pfr_id": "WilsEm00",
-      "snaps": 0,
-      "pct": null,
+      "snaps": 20,
+      "pct": 32.0,
       "avg_3wk": 40.0,
-      "season_avg": 40.3,
+      "season_avg": 39.2,
       "delta": null,
       "trend": 0,
       "history": [
@@ -5101,6 +5101,16 @@
           "defense_pct": null,
           "st_snaps": 7,
           "st_pct": 25.0
+        },
+        {
+          "week": 13,
+          "team": "SEA",
+          "offense_snaps": 20,
+          "offense_pct": 32.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -8829,16 +8839,11 @@
       "unit": "Offense",
       "team": "NE",
       "leagues": [
-        "EGS SIM",
-        "EGS SFX"
+        "EGS SIM"
       ],
       "status": [
         {
           "league": "EGS SIM",
-          "status": "ROSTER"
-        },
-        {
-          "league": "EGS SFX",
           "status": "ROSTER"
         }
       ],
@@ -11186,12 +11191,12 @@
         }
       ],
       "pfr_id": "WillQu00",
-      "snaps": 28,
-      "pct": 47.0,
-      "avg_3wk": 54.7,
-      "season_avg": 63.8,
-      "delta": -4.0,
-      "trend": 0,
+      "snaps": 46,
+      "pct": 73.0,
+      "avg_3wk": 57.0,
+      "season_avg": 64.5,
+      "delta": 26.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -11312,6 +11317,16 @@
           "defense_pct": 47.0,
           "st_snaps": 3,
           "st_pct": 9.0
+        },
+        {
+          "week": 13,
+          "team": "DAL",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 46,
+          "defense_pct": 73.0,
+          "st_snaps": 3,
+          "st_pct": 14.0
         }
       ]
     },
@@ -11631,66 +11646,6 @@
           "defense_pct": 100.0,
           "st_snaps": 11,
           "st_pct": 37.0
-        }
-      ]
-    },
-    {
-      "player_id": "16384",
-      "player": "Tyson Bagent",
-      "position": "QB",
-      "unit": "Offense",
-      "team": "CHI",
-      "leagues": [
-        "EGS SFX",
-        "MLS Dynasty League"
-      ],
-      "status": [
-        {
-          "league": "EGS SFX",
-          "status": "ROSTER"
-        },
-        {
-          "league": "MLS Dynasty League",
-          "status": "ROSTER"
-        }
-      ],
-      "pfr_id": "BageTy00",
-      "snaps": 46,
-      "pct": 67.0,
-      "avg_3wk": 60.3,
-      "season_avg": 60.3,
-      "delta": -33.0,
-      "trend": -1,
-      "history": [
-        {
-          "week": 2,
-          "team": "CHI",
-          "offense_snaps": 10,
-          "offense_pct": 14.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 4,
-          "team": "CHI",
-          "offense_snaps": 93,
-          "offense_pct": 100.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 5,
-          "team": "CHI",
-          "offense_snaps": 46,
-          "offense_pct": 67.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
         }
       ]
     },
@@ -13298,6 +13253,61 @@
           "offense_pct": null,
           "defense_snaps": 57,
           "defense_pct": 88.0,
+          "st_snaps": 0,
+          "st_pct": null
+        }
+      ]
+    },
+    {
+      "player_id": "16384",
+      "player": "Tyson Bagent",
+      "position": "QB",
+      "unit": "Offense",
+      "team": "CHI",
+      "leagues": [
+        "MLS Dynasty League"
+      ],
+      "status": [
+        {
+          "league": "MLS Dynasty League",
+          "status": "ROSTER"
+        }
+      ],
+      "pfr_id": "BageTy00",
+      "snaps": 46,
+      "pct": 67.0,
+      "avg_3wk": 60.3,
+      "season_avg": 60.3,
+      "delta": -33.0,
+      "trend": -1,
+      "history": [
+        {
+          "week": 2,
+          "team": "CHI",
+          "offense_snaps": 10,
+          "offense_pct": 14.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 4,
+          "team": "CHI",
+          "offense_snaps": 93,
+          "offense_pct": 100.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 5,
+          "team": "CHI",
+          "offense_snaps": 46,
+          "offense_pct": 67.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
         }
