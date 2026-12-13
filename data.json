@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 14,
-  "updated_at": "2026-12-12T01:59:42Z",
+  "updated_at": "2026-12-13T00:44:02Z",
   "status": "Live data",
   "leagues": [
     "EGS PRO",
@@ -4612,16 +4612,11 @@
       "unit": "IDP",
       "team": "ATL",
       "leagues": [
-        "EGS PRO",
-        "MLS Dynasty League"
+        "EGS PRO"
       ],
       "status": [
         {
           "league": "EGS PRO",
-          "status": "ROSTER"
-        },
-        {
-          "league": "MLS Dynasty League",
           "status": "ROSTER"
         }
       ],
@@ -4980,81 +4975,6 @@
       ]
     },
     {
-      "player_id": "17538",
-      "player": "Harrison Wallace",
-      "position": "WR",
-      "unit": "Offense",
-      "team": "ARI",
-      "leagues": [
-        "EGS PRO"
-      ],
-      "status": [
-        {
-          "league": "EGS PRO",
-          "status": "ROSTER"
-        }
-      ],
-      "pfr_id": "WallHa00",
-      "snaps": 51,
-      "pct": 73.0,
-      "avg_3wk": 56.7,
-      "season_avg": 37.6,
-      "delta": 40.0,
-      "trend": 1,
-      "history": [
-        {
-          "week": 9,
-          "team": "ARI",
-          "offense_snaps": 2,
-          "offense_pct": 4.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 2,
-          "st_pct": 10.0
-        },
-        {
-          "week": 10,
-          "team": "ARI",
-          "offense_snaps": 5,
-          "offense_pct": 14.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 4,
-          "st_pct": 18.0
-        },
-        {
-          "week": 11,
-          "team": "ARI",
-          "offense_snaps": 36,
-          "offense_pct": 64.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 12,
-          "team": "ARI",
-          "offense_snaps": 21,
-          "offense_pct": 33.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 4,
-          "st_pct": 15.0
-        },
-        {
-          "week": 13,
-          "team": "ARI",
-          "offense_snaps": 51,
-          "offense_pct": 73.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
-        }
-      ]
-    },
-    {
       "player_id": "16384",
       "player": "Tyson Bagent",
       "position": "QB",
@@ -5109,6 +5029,131 @@
           "offense_pct": 67.0,
           "defense_snaps": 0,
           "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        }
+      ]
+    },
+    {
+      "player_id": "16293",
+      "player": "Clark Phillips",
+      "position": "CB",
+      "unit": "IDP",
+      "team": "CHI",
+      "leagues": [
+        "EGS PRO"
+      ],
+      "status": [
+        {
+          "league": "EGS PRO",
+          "status": "ROSTER"
+        }
+      ],
+      "pfr_id": "PhilCl00",
+      "snaps": 53,
+      "pct": 80.0,
+      "avg_3wk": 70.3,
+      "season_avg": 43.9,
+      "delta": 24.0,
+      "trend": 1,
+      "history": [
+        {
+          "week": 1,
+          "team": "CHI",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 6,
+          "st_pct": 16.0
+        },
+        {
+          "week": 2,
+          "team": "CHI",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 6,
+          "st_pct": 29.0
+        },
+        {
+          "week": 3,
+          "team": "CHI",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 2,
+          "st_pct": 11.0
+        },
+        {
+          "week": 6,
+          "team": "CHI",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 22,
+          "defense_pct": 40.0,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 7,
+          "team": "CHI",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 5,
+          "defense_pct": 9.0,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 8,
+          "team": "CHI",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 8,
+          "defense_pct": 13.0,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 9,
+          "team": "CHI",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 23,
+          "defense_pct": 34.0,
+          "st_snaps": 1,
+          "st_pct": 3.0
+        },
+        {
+          "week": 11,
+          "team": "CHI",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 54,
+          "defense_pct": 75.0,
+          "st_snaps": 2,
+          "st_pct": 9.0
+        },
+        {
+          "week": 12,
+          "team": "CHI",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 40,
+          "defense_pct": 56.0,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 13,
+          "team": "CHI",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 53,
+          "defense_pct": 80.0,
           "st_snaps": 0,
           "st_pct": null
         }
@@ -5998,6 +6043,101 @@
       ]
     },
     {
+      "player_id": "17473",
+      "player": "Jadarian Price",
+      "position": "RB",
+      "unit": "Offense",
+      "team": "SEA",
+      "leagues": [
+        "EGS PRO"
+      ],
+      "status": [
+        {
+          "league": "EGS PRO",
+          "status": "INJURED_RESERVE"
+        }
+      ],
+      "pfr_id": "PricJa02",
+      "snaps": 22,
+      "pct": 33.0,
+      "avg_3wk": 32.3,
+      "season_avg": 36.4,
+      "delta": 5.0,
+      "trend": 1,
+      "history": [
+        {
+          "week": 1,
+          "team": "SEA",
+          "offense_snaps": 24,
+          "offense_pct": 48.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 2,
+          "team": "SEA",
+          "offense_snaps": 24,
+          "offense_pct": 34.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 3,
+          "team": "SEA",
+          "offense_snaps": 19,
+          "offense_pct": 28.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 8,
+          "team": "SEA",
+          "offense_snaps": 30,
+          "offense_pct": 48.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 9,
+          "team": "SEA",
+          "offense_snaps": 24,
+          "offense_pct": 36.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 2,
+          "st_pct": 10.0
+        },
+        {
+          "week": 10,
+          "team": "SEA",
+          "offense_snaps": 16,
+          "offense_pct": 28.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 1,
+          "st_pct": 4.0
+        },
+        {
+          "week": 12,
+          "team": "SEA",
+          "offense_snaps": 22,
+          "offense_pct": 33.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        }
+      ]
+    },
+    {
       "player_id": "16654",
       "player": "Jonah Elliss",
       "position": "DE",
@@ -6468,101 +6608,6 @@
       ]
     },
     {
-      "player_id": "17473",
-      "player": "Jadarian Price",
-      "position": "RB",
-      "unit": "Offense",
-      "team": "SEA",
-      "leagues": [
-        "EGS PRO"
-      ],
-      "status": [
-        {
-          "league": "EGS PRO",
-          "status": "TAXI_SQUAD"
-        }
-      ],
-      "pfr_id": "PricJa02",
-      "snaps": 22,
-      "pct": 33.0,
-      "avg_3wk": 32.3,
-      "season_avg": 36.4,
-      "delta": 5.0,
-      "trend": 1,
-      "history": [
-        {
-          "week": 1,
-          "team": "SEA",
-          "offense_snaps": 24,
-          "offense_pct": 48.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 2,
-          "team": "SEA",
-          "offense_snaps": 24,
-          "offense_pct": 34.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 3,
-          "team": "SEA",
-          "offense_snaps": 19,
-          "offense_pct": 28.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 8,
-          "team": "SEA",
-          "offense_snaps": 30,
-          "offense_pct": 48.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
-        },
-        {
-          "week": 9,
-          "team": "SEA",
-          "offense_snaps": 24,
-          "offense_pct": 36.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 2,
-          "st_pct": 10.0
-        },
-        {
-          "week": 10,
-          "team": "SEA",
-          "offense_snaps": 16,
-          "offense_pct": 28.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 1,
-          "st_pct": 4.0
-        },
-        {
-          "week": 12,
-          "team": "SEA",
-          "offense_snaps": 22,
-          "offense_pct": 33.0,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 0,
-          "st_pct": null
-        }
-      ]
-    },
-    {
       "player_id": "17521",
       "player": "Zavion Thomas",
       "position": "WR",
@@ -6854,6 +6899,81 @@
           "defense_pct": 75.0,
           "st_snaps": 2,
           "st_pct": 6.0
+        }
+      ]
+    },
+    {
+      "player_id": "17538",
+      "player": "Harrison Wallace",
+      "position": "WR",
+      "unit": "Offense",
+      "team": "ARI",
+      "leagues": [
+        "EGS PRO"
+      ],
+      "status": [
+        {
+          "league": "EGS PRO",
+          "status": "TAXI_SQUAD"
+        }
+      ],
+      "pfr_id": "WallHa00",
+      "snaps": 51,
+      "pct": 73.0,
+      "avg_3wk": 56.7,
+      "season_avg": 37.6,
+      "delta": 40.0,
+      "trend": 1,
+      "history": [
+        {
+          "week": 9,
+          "team": "ARI",
+          "offense_snaps": 2,
+          "offense_pct": 4.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 2,
+          "st_pct": 10.0
+        },
+        {
+          "week": 10,
+          "team": "ARI",
+          "offense_snaps": 5,
+          "offense_pct": 14.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 4,
+          "st_pct": 18.0
+        },
+        {
+          "week": 11,
+          "team": "ARI",
+          "offense_snaps": 36,
+          "offense_pct": 64.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 12,
+          "team": "ARI",
+          "offense_snaps": 21,
+          "offense_pct": 33.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 4,
+          "st_pct": 15.0
+        },
+        {
+          "week": 13,
+          "team": "ARI",
+          "offense_snaps": 51,
+          "offense_pct": 73.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -10119,6 +10239,81 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        }
+      ]
+    },
+    {
+      "player_id": "17077",
+      "player": "Xavier Restrepo",
+      "position": "WR",
+      "unit": "Offense",
+      "team": "TEN",
+      "leagues": [
+        "EGS SIM"
+      ],
+      "status": [
+        {
+          "league": "EGS SIM",
+          "status": "ROSTER"
+        }
+      ],
+      "pfr_id": "RestXa00",
+      "snaps": 37,
+      "pct": 52.0,
+      "avg_3wk": 27.7,
+      "season_avg": 29.0,
+      "delta": 46.0,
+      "trend": 1,
+      "history": [
+        {
+          "week": 8,
+          "team": "TEN",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 19,
+          "st_pct": 63.0
+        },
+        {
+          "week": 10,
+          "team": "TEN",
+          "offense_snaps": 19,
+          "offense_pct": 33.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 14,
+          "st_pct": 47.0
+        },
+        {
+          "week": 11,
+          "team": "TEN",
+          "offense_snaps": 17,
+          "offense_pct": 25.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 15,
+          "st_pct": 50.0
+        },
+        {
+          "week": 12,
+          "team": "TEN",
+          "offense_snaps": 4,
+          "offense_pct": 6.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 15,
+          "st_pct": 54.0
+        },
+        {
+          "week": 13,
+          "team": "TEN",
+          "offense_snaps": 37,
+          "offense_pct": 52.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 11,
+          "st_pct": 37.0
         }
       ]
     },
@@ -14460,6 +14655,51 @@
           "defense_pct": 64.0,
           "st_snaps": 4,
           "st_pct": 20.0
+        }
+      ]
+    },
+    {
+      "player_id": "17486",
+      "player": "Jam Miller",
+      "position": "RB",
+      "unit": "Offense",
+      "team": "ATL",
+      "leagues": [
+        "MLS Dynasty League"
+      ],
+      "status": [
+        {
+          "league": "MLS Dynasty League",
+          "status": "ROSTER"
+        }
+      ],
+      "pfr_id": "MillJa03",
+      "snaps": 2,
+      "pct": 3.0,
+      "avg_3wk": 6.5,
+      "season_avg": 6.5,
+      "delta": -7.0,
+      "trend": -1,
+      "history": [
+        {
+          "week": 12,
+          "team": "ATL",
+          "offense_snaps": 6,
+          "offense_pct": 10.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 7,
+          "st_pct": 35.0
+        },
+        {
+          "week": 13,
+          "team": "ATL",
+          "offense_snaps": 2,
+          "offense_pct": 3.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 6,
+          "st_pct": 19.0
         }
       ]
     },
