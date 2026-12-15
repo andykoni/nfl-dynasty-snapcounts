@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 14,
-  "updated_at": "2026-12-14T00:18:46Z",
+  "updated_at": "2026-12-15T05:52:28Z",
   "status": "Live data",
   "leagues": [
     "EGS PRO",
@@ -191,12 +191,12 @@
         }
       ],
       "pfr_id": "WhitRa01",
-      "snaps": 5,
-      "pct": 9.0,
-      "avg_3wk": 19.0,
-      "season_avg": 43.4,
-      "delta": -17.0,
-      "trend": -1,
+      "snaps": 12,
+      "pct": 21.0,
+      "avg_3wk": 18.7,
+      "season_avg": 41.5,
+      "delta": 12.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -307,6 +307,16 @@
           "defense_pct": null,
           "st_snaps": 6,
           "st_pct": 20.0
+        },
+        {
+          "week": 14,
+          "team": "WAS",
+          "offense_snaps": 12,
+          "offense_pct": 21.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 5,
+          "st_pct": 17.0
         }
       ]
     },
@@ -336,12 +346,12 @@
         }
       ],
       "pfr_id": "TaylJo02",
-      "snaps": 57,
-      "pct": 89.0,
-      "avg_3wk": 75.0,
-      "season_avg": 76.1,
-      "delta": 21.0,
-      "trend": 1,
+      "snaps": 69,
+      "pct": 88.0,
+      "avg_3wk": 81.7,
+      "season_avg": 77.0,
+      "delta": -1.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -462,6 +472,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "IND",
+          "offense_snaps": 69,
+          "offense_pct": 88.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -481,12 +501,12 @@
         }
       ],
       "pfr_id": "LatuLa00",
-      "snaps": 49,
-      "pct": 88.0,
-      "avg_3wk": 81.0,
-      "season_avg": 77.9,
-      "delta": 17.0,
-      "trend": 1,
+      "snaps": 34,
+      "pct": 74.0,
+      "avg_3wk": 77.7,
+      "season_avg": 77.6,
+      "delta": -14.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -607,6 +627,16 @@
           "defense_pct": 88.0,
           "st_snaps": 4,
           "st_pct": 12.0
+        },
+        {
+          "week": 14,
+          "team": "IND",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 34,
+          "defense_pct": 74.0,
+          "st_snaps": 1,
+          "st_pct": 5.0
         }
       ]
     },
@@ -786,12 +816,12 @@
         }
       ],
       "pfr_id": "DiabYa00",
-      "snaps": 31,
-      "pct": 57.0,
-      "avg_3wk": 54.3,
-      "season_avg": 53.2,
-      "delta": 1.0,
-      "trend": 0,
+      "snaps": 38,
+      "pct": 67.0,
+      "avg_3wk": 60.0,
+      "season_avg": 54.3,
+      "delta": 10.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -902,6 +932,16 @@
           "defense_pct": 57.0,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "TB",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 38,
+          "defense_pct": 67.0,
+          "st_snaps": 5,
+          "st_pct": 18.0
         }
       ]
     },
@@ -926,12 +966,12 @@
         }
       ],
       "pfr_id": "JohnJe07",
-      "snaps": 41,
-      "pct": 77.0,
-      "avg_3wk": 65.0,
-      "season_avg": 62.9,
-      "delta": 21.0,
-      "trend": 1,
+      "snaps": 43,
+      "pct": 65.0,
+      "avg_3wk": 66.0,
+      "season_avg": 63.1,
+      "delta": -12.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -1052,6 +1092,16 @@
           "defense_pct": 77.0,
           "st_snaps": 3,
           "st_pct": 10.0
+        },
+        {
+          "week": 14,
+          "team": "TEN",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 43,
+          "defense_pct": 65.0,
+          "st_snaps": 5,
+          "st_pct": 19.0
         }
       ]
     },
@@ -1076,12 +1126,12 @@
         }
       ],
       "pfr_id": "DeJeCo00",
-      "snaps": 69,
-      "pct": 99.0,
-      "avg_3wk": 68.0,
-      "season_avg": 91.6,
-      "delta": 94.0,
-      "trend": 1,
+      "snaps": 73,
+      "pct": 94.0,
+      "avg_3wk": 66.0,
+      "season_avg": 91.8,
+      "delta": -5.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -1202,6 +1252,16 @@
           "defense_pct": 99.0,
           "st_snaps": 6,
           "st_pct": 18.0
+        },
+        {
+          "week": 14,
+          "team": "PHI",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 73,
+          "defense_pct": 94.0,
+          "st_snaps": 8,
+          "st_pct": 38.0
         }
       ]
     },
@@ -1381,10 +1441,10 @@
         }
       ],
       "pfr_id": "StroCJ00",
-      "snaps": 64,
+      "snaps": 82,
       "pct": 100.0,
       "avg_3wk": 100.0,
-      "season_avg": 99.1,
+      "season_avg": 99.2,
       "delta": 0.0,
       "trend": 0,
       "history": [
@@ -1507,6 +1567,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "HOU",
+          "offense_snaps": 82,
+          "offense_pct": 100.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -1536,12 +1606,12 @@
         }
       ],
       "pfr_id": "ParkCo02",
-      "snaps": 44,
-      "pct": 83.0,
-      "avg_3wk": 78.7,
-      "season_avg": 69.6,
-      "delta": 0.0,
-      "trend": 0,
+      "snaps": 35,
+      "pct": 59.0,
+      "avg_3wk": 75.0,
+      "season_avg": 68.6,
+      "delta": -24.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -1642,6 +1712,16 @@
           "defense_pct": null,
           "st_snaps": 3,
           "st_pct": 15.0
+        },
+        {
+          "week": 14,
+          "team": "LA",
+          "offense_snaps": 35,
+          "offense_pct": 59.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 6,
+          "st_pct": 22.0
         }
       ]
     },
@@ -1666,12 +1746,12 @@
         }
       ],
       "pfr_id": "BurrJo01",
-      "snaps": 69,
-      "pct": 92.0,
+      "snaps": 73,
+      "pct": 100.0,
       "avg_3wk": 97.3,
-      "season_avg": 98.4,
-      "delta": -8.0,
-      "trend": -1,
+      "season_avg": 98.5,
+      "delta": 8.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -1788,6 +1868,16 @@
           "team": "CIN",
           "offense_snaps": 69,
           "offense_pct": 92.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "CIN",
+          "offense_snaps": 73,
+          "offense_pct": 100.0,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 0,
@@ -1961,12 +2051,12 @@
         }
       ],
       "pfr_id": "AlleBr05",
-      "snaps": 33,
-      "pct": 61.0,
-      "avg_3wk": 48.7,
-      "season_avg": 63.0,
-      "delta": 24.0,
-      "trend": 1,
+      "snaps": 41,
+      "pct": 55.0,
+      "avg_3wk": 51.0,
+      "season_avg": 62.4,
+      "delta": -6.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -2087,6 +2177,16 @@
           "defense_pct": null,
           "st_snaps": 6,
           "st_pct": 19.0
+        },
+        {
+          "week": 14,
+          "team": "NYJ",
+          "offense_snaps": 41,
+          "offense_pct": 55.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 5,
+          "st_pct": 14.0
         }
       ]
     },
@@ -2221,12 +2321,12 @@
         }
       ],
       "pfr_id": "LaPoSa01",
-      "snaps": 59,
-      "pct": 92.0,
-      "avg_3wk": 92.3,
-      "season_avg": 89.6,
-      "delta": -2.0,
-      "trend": 0,
+      "snaps": 54,
+      "pct": 82.0,
+      "avg_3wk": 89.3,
+      "season_avg": 89.0,
+      "delta": -10.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -2347,6 +2447,16 @@
           "defense_pct": null,
           "st_snaps": 1,
           "st_pct": 3.0
+        },
+        {
+          "week": 14,
+          "team": "DET",
+          "offense_snaps": 54,
+          "offense_pct": 82.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 1,
+          "st_pct": 4.0
         }
       ]
     },
@@ -2376,12 +2486,12 @@
         }
       ],
       "pfr_id": "OlivEd00",
-      "snaps": 41,
-      "pct": 64.0,
-      "avg_3wk": 60.3,
-      "season_avg": 55.4,
-      "delta": -11.0,
-      "trend": -1,
+      "snaps": 48,
+      "pct": 76.0,
+      "avg_3wk": 71.7,
+      "season_avg": 57.5,
+      "delta": 12.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -2470,6 +2580,16 @@
           "offense_pct": null,
           "defense_snaps": 41,
           "defense_pct": 64.0,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "BUF",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 48,
+          "defense_pct": 76.0,
           "st_snaps": 0,
           "st_pct": null
         }
@@ -2626,12 +2746,12 @@
         }
       ],
       "pfr_id": "ThibKa00",
-      "snaps": 62,
-      "pct": 91.0,
-      "avg_3wk": 78.3,
+      "snaps": 39,
+      "pct": 76.0,
+      "avg_3wk": 79.7,
       "season_avg": 75.5,
-      "delta": 19.0,
-      "trend": 1,
+      "delta": -15.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -2752,6 +2872,16 @@
           "defense_pct": 91.0,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "NYG",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 39,
+          "defense_pct": 76.0,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -2771,12 +2901,12 @@
         }
       ],
       "pfr_id": "ChinJe00",
-      "snaps": 67,
-      "pct": 100.0,
-      "avg_3wk": 100.0,
-      "season_avg": 100.0,
-      "delta": 0.0,
-      "trend": 0,
+      "snaps": 50,
+      "pct": 86.0,
+      "avg_3wk": 95.3,
+      "season_avg": 98.9,
+      "delta": -14.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -2897,6 +3027,16 @@
           "defense_pct": 100.0,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "LV",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 50,
+          "defense_pct": 86.0,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -2931,11 +3071,11 @@
         }
       ],
       "pfr_id": "RobeAm00",
-      "snaps": 64,
-      "pct": 98.0,
-      "avg_3wk": 97.7,
-      "season_avg": 98.4,
-      "delta": 2.0,
+      "snaps": 78,
+      "pct": 95.0,
+      "avg_3wk": 96.3,
+      "season_avg": 98.1,
+      "delta": -3.0,
       "trend": 0,
       "history": [
         {
@@ -3027,6 +3167,16 @@
           "defense_pct": 98.0,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "WAS",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 78,
+          "defense_pct": 95.0,
+          "st_snaps": 2,
+          "st_pct": 7.0
         }
       ]
     },
@@ -3346,12 +3496,12 @@
         }
       ],
       "pfr_id": "MumpKo00",
-      "snaps": 49,
-      "pct": 92.0,
-      "avg_3wk": 81.7,
-      "season_avg": 52.6,
-      "delta": 2.0,
-      "trend": 0,
+      "snaps": 57,
+      "pct": 97.0,
+      "avg_3wk": 93.0,
+      "season_avg": 56.0,
+      "delta": 5.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -3472,6 +3622,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "LA",
+          "offense_snaps": 57,
+          "offense_pct": 97.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 1,
+          "st_pct": 4.0
         }
       ]
     },
@@ -3491,11 +3651,11 @@
         }
       ],
       "pfr_id": "MartJa04",
-      "snaps": 35,
-      "pct": 49.0,
-      "avg_3wk": 57.0,
-      "season_avg": 60.2,
-      "delta": 1.0,
+      "snaps": 43,
+      "pct": 52.0,
+      "avg_3wk": 49.7,
+      "season_avg": 59.5,
+      "delta": 3.0,
       "trend": 0,
       "history": [
         {
@@ -3617,6 +3777,16 @@
           "defense_pct": 49.0,
           "st_snaps": 14,
           "st_pct": 47.0
+        },
+        {
+          "week": 14,
+          "team": "WAS",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 43,
+          "defense_pct": 52.0,
+          "st_snaps": 13,
+          "st_pct": 45.0
         }
       ]
     },
@@ -3646,12 +3816,12 @@
         }
       ],
       "pfr_id": "HuntAd00",
-      "snaps": 24,
-      "pct": 32.0,
-      "avg_3wk": 27.7,
-      "season_avg": 39.4,
-      "delta": -1.0,
-      "trend": 0,
+      "snaps": 12,
+      "pct": 22.0,
+      "avg_3wk": 29.0,
+      "season_avg": 38.1,
+      "delta": -10.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -3772,6 +3942,16 @@
           "defense_pct": 32.0,
           "st_snaps": 14,
           "st_pct": 50.0
+        },
+        {
+          "week": 14,
+          "team": "CLE",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 12,
+          "defense_pct": 22.0,
+          "st_snaps": 4,
+          "st_pct": 18.0
         }
       ]
     },
@@ -3791,10 +3971,10 @@
         }
       ],
       "pfr_id": "TooTHe00",
-      "snaps": 61,
+      "snaps": 57,
       "pct": 100.0,
       "avg_3wk": 100.0,
-      "season_avg": 96.5,
+      "season_avg": 96.9,
       "delta": 0.0,
       "trend": 0,
       "history": [
@@ -3877,6 +4057,16 @@
           "defense_pct": 100.0,
           "st_snaps": 3,
           "st_pct": 17.0
+        },
+        {
+          "week": 14,
+          "team": "HOU",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 57,
+          "defense_pct": 100.0,
+          "st_snaps": 5,
+          "st_pct": 17.0
         }
       ]
     },
@@ -3901,10 +4091,10 @@
         }
       ],
       "pfr_id": "LeexWi00",
-      "snaps": 76,
+      "snaps": 56,
       "pct": 100.0,
       "avg_3wk": 100.0,
-      "season_avg": 81.1,
+      "season_avg": 82.8,
       "delta": 0.0,
       "trend": 0,
       "history": [
@@ -4007,6 +4197,16 @@
           "defense_pct": 100.0,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "CAR",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 56,
+          "defense_pct": 100.0,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -4026,12 +4226,12 @@
         }
       ],
       "pfr_id": "DodsTy01",
-      "snaps": 56,
-      "pct": 74.0,
-      "avg_3wk": 87.3,
-      "season_avg": 76.6,
-      "delta": -19.0,
-      "trend": -1,
+      "snaps": 42,
+      "pct": 75.0,
+      "avg_3wk": 80.7,
+      "season_avg": 76.4,
+      "delta": 1.0,
+      "trend": 0,
       "history": [
         {
           "week": 3,
@@ -4132,6 +4332,16 @@
           "defense_pct": 74.0,
           "st_snaps": 6,
           "st_pct": 24.0
+        },
+        {
+          "week": 14,
+          "team": "CAR",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 42,
+          "defense_pct": 75.0,
+          "st_snaps": 4,
+          "st_pct": 11.0
         }
       ]
     },
@@ -4161,12 +4371,12 @@
         }
       ],
       "pfr_id": "GoulAn00",
-      "snaps": 42,
-      "pct": 66.0,
-      "avg_3wk": 59.3,
-      "season_avg": 36.2,
-      "delta": 8.0,
-      "trend": 1,
+      "snaps": 44,
+      "pct": 56.0,
+      "avg_3wk": 60.0,
+      "season_avg": 39.5,
+      "delta": -10.0,
+      "trend": -1,
       "history": [
         {
           "week": 2,
@@ -4257,6 +4467,16 @@
           "defense_pct": null,
           "st_snaps": 7,
           "st_pct": 21.0
+        },
+        {
+          "week": 14,
+          "team": "IND",
+          "offense_snaps": 44,
+          "offense_pct": 56.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 6,
+          "st_pct": 29.0
         }
       ]
     },
@@ -4291,12 +4511,12 @@
         }
       ],
       "pfr_id": "JoseKe03",
-      "snaps": 47,
-      "pct": 72.0,
-      "avg_3wk": 73.0,
-      "season_avg": 73.0,
-      "delta": -8.0,
-      "trend": -1,
+      "snaps": 56,
+      "pct": 82.0,
+      "avg_3wk": 78.0,
+      "season_avg": 75.2,
+      "delta": 10.0,
+      "trend": 1,
       "history": [
         {
           "week": 11,
@@ -4325,6 +4545,16 @@
           "offense_pct": null,
           "defense_snaps": 47,
           "defense_pct": 72.0,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "DET",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 56,
+          "defense_pct": 82.0,
           "st_snaps": 0,
           "st_pct": null
         }
@@ -4357,11 +4587,11 @@
       ],
       "pfr_id": "CrosJa00",
       "snaps": 30,
-      "pct": 57.0,
-      "avg_3wk": 47.0,
-      "season_avg": 45.5,
-      "delta": 14.0,
-      "trend": 1,
+      "pct": 53.0,
+      "avg_3wk": 51.0,
+      "season_avg": 46.3,
+      "delta": -4.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -4438,6 +4668,16 @@
           "team": "WAS",
           "offense_snaps": 30,
           "offense_pct": 57.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "WAS",
+          "offense_snaps": 30,
+          "offense_pct": 53.0,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 0,
@@ -4621,12 +4861,12 @@
         }
       ],
       "pfr_id": "RobiJa03",
-      "snaps": 17,
-      "pct": 27.0,
-      "avg_3wk": 62.5,
-      "season_avg": 62.5,
-      "delta": -71.0,
-      "trend": -1,
+      "snaps": 27,
+      "pct": 37.0,
+      "avg_3wk": 54.0,
+      "season_avg": 54.0,
+      "delta": 10.0,
+      "trend": 1,
       "history": [
         {
           "week": 4,
@@ -4687,6 +4927,16 @@
           "defense_pct": 27.0,
           "st_snaps": 26,
           "st_pct": 84.0
+        },
+        {
+          "week": 14,
+          "team": "ATL",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 27,
+          "defense_pct": 37.0,
+          "st_snaps": 19,
+          "st_pct": 86.0
         }
       ]
     },
@@ -4706,11 +4956,11 @@
         }
       ],
       "pfr_id": "ReadD.00",
-      "snaps": 48,
-      "pct": 71.0,
-      "avg_3wk": 67.0,
-      "season_avg": 60.2,
-      "delta": -2.0,
+      "snaps": 34,
+      "pct": 67.0,
+      "avg_3wk": 70.3,
+      "season_avg": 60.7,
+      "delta": -4.0,
       "trend": 0,
       "history": [
         {
@@ -4832,6 +5082,16 @@
           "defense_pct": 71.0,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "NYG",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 34,
+          "defense_pct": 67.0,
+          "st_snaps": 1,
+          "st_pct": 4.0
         }
       ]
     },
@@ -4840,7 +5100,7 @@
       "player": "Bobby Wagner",
       "position": "LB",
       "unit": "IDP",
-      "team": "",
+      "team": "DET",
       "leagues": [
         "EGS PRO"
       ],
@@ -4851,13 +5111,24 @@
         }
       ],
       "pfr_id": "WagnBo00",
-      "snaps": null,
-      "pct": null,
-      "avg_3wk": null,
-      "season_avg": null,
+      "snaps": 15,
+      "pct": 22.0,
+      "avg_3wk": 22.0,
+      "season_avg": 22.0,
       "delta": null,
       "trend": 0,
-      "history": []
+      "history": [
+        {
+          "week": 14,
+          "team": "DET",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 15,
+          "defense_pct": 22.0,
+          "st_snaps": 0,
+          "st_pct": null
+        }
+      ]
     },
     {
       "player_id": "16432",
@@ -4875,12 +5146,12 @@
         }
       ],
       "pfr_id": "WilsEm00",
-      "snaps": 20,
-      "pct": 32.0,
-      "avg_3wk": 40.0,
-      "season_avg": 39.2,
-      "delta": null,
-      "trend": 0,
+      "snaps": 14,
+      "pct": 27.0,
+      "avg_3wk": 29.5,
+      "season_avg": 37.9,
+      "delta": -5.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -4971,6 +5242,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "SEA",
+          "offense_snaps": 14,
+          "offense_pct": 27.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -5050,12 +5331,12 @@
         }
       ],
       "pfr_id": "PhilCl00",
-      "snaps": 53,
-      "pct": 80.0,
-      "avg_3wk": 70.3,
-      "season_avg": 43.9,
-      "delta": 24.0,
-      "trend": 1,
+      "snaps": 24,
+      "pct": 31.0,
+      "avg_3wk": 55.7,
+      "season_avg": 42.2,
+      "delta": -49.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -5156,6 +5437,16 @@
           "defense_pct": 80.0,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "CHI",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 24,
+          "defense_pct": 31.0,
+          "st_snaps": 2,
+          "st_pct": 7.0
         }
       ]
     },
@@ -5198,7 +5489,7 @@
       "player": "Isiah Pacheco",
       "position": "RB",
       "unit": "Offense",
-      "team": "",
+      "team": "DET",
       "leagues": [
         "EGS PRO",
         "EGS SIM",
@@ -5219,13 +5510,24 @@
         }
       ],
       "pfr_id": "PachIs00",
-      "snaps": null,
-      "pct": null,
-      "avg_3wk": null,
-      "season_avg": null,
+      "snaps": 28,
+      "pct": 42.0,
+      "avg_3wk": 42.0,
+      "season_avg": 42.0,
       "delta": null,
       "trend": 0,
-      "history": []
+      "history": [
+        {
+          "week": 14,
+          "team": "DET",
+          "offense_snaps": 28,
+          "offense_pct": 42.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 3,
+          "st_pct": 12.0
+        }
+      ]
     },
     {
       "player_id": "13697",
@@ -6263,12 +6565,12 @@
         }
       ],
       "pfr_id": "GiddDJ00",
-      "snaps": 6,
-      "pct": 9.0,
-      "avg_3wk": 8.7,
-      "season_avg": 9.8,
-      "delta": -5.0,
-      "trend": -1,
+      "snaps": 9,
+      "pct": 12.0,
+      "avg_3wk": 11.7,
+      "season_avg": 10.2,
+      "delta": 3.0,
+      "trend": 0,
       "history": [
         {
           "week": 8,
@@ -6305,6 +6607,16 @@
           "team": "IND",
           "offense_snaps": 6,
           "offense_pct": 9.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "IND",
+          "offense_snaps": 9,
+          "offense_pct": 12.0,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 0,
@@ -6478,12 +6790,12 @@
         }
       ],
       "pfr_id": "HursTe00",
-      "snaps": 39,
-      "pct": 57.0,
-      "avg_3wk": 62.3,
-      "season_avg": 53.8,
-      "delta": -9.0,
-      "trend": -1,
+      "snaps": 72,
+      "pct": 92.0,
+      "avg_3wk": 71.7,
+      "season_avg": 56.8,
+      "delta": 35.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -6604,6 +6916,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "TB",
+          "offense_snaps": 72,
+          "offense_pct": 92.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -6633,12 +6955,12 @@
         }
       ],
       "pfr_id": "ThomZa05",
-      "snaps": 30,
-      "pct": 47.0,
-      "avg_3wk": 26.7,
-      "season_avg": 15.7,
-      "delta": 39.0,
-      "trend": 1,
+      "snaps": 17,
+      "pct": 28.0,
+      "avg_3wk": 27.7,
+      "season_avg": 16.8,
+      "delta": -19.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -6759,6 +7081,16 @@
           "defense_pct": null,
           "st_snaps": 9,
           "st_pct": 29.0
+        },
+        {
+          "week": 14,
+          "team": "CHI",
+          "offense_snaps": 17,
+          "offense_pct": 28.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 8,
+          "st_pct": 29.0
         }
       ]
     },
@@ -6783,12 +7115,12 @@
         }
       ],
       "pfr_id": "HaulAJ00",
-      "snaps": 42,
-      "pct": 75.0,
-      "avg_3wk": 79.3,
-      "season_avg": 81.8,
-      "delta": -2.0,
-      "trend": 0,
+      "snaps": 28,
+      "pct": 61.0,
+      "avg_3wk": 71.0,
+      "season_avg": 80.1,
+      "delta": -14.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -6899,6 +7231,16 @@
           "defense_pct": 75.0,
           "st_snaps": 2,
           "st_pct": 6.0
+        },
+        {
+          "week": 14,
+          "team": "IND",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 28,
+          "defense_pct": 61.0,
+          "st_snaps": 1,
+          "st_pct": 5.0
         }
       ]
     },
@@ -6998,10 +7340,10 @@
         }
       ],
       "pfr_id": "SweaMo00",
-      "snaps": 54,
-      "pct": 82.0,
-      "avg_3wk": 80.0,
-      "season_avg": 72.7,
+      "snaps": 66,
+      "pct": 85.0,
+      "avg_3wk": 82.0,
+      "season_avg": 73.8,
       "delta": 3.0,
       "trend": 0,
       "history": [
@@ -7104,6 +7446,16 @@
           "defense_pct": 82.0,
           "st_snaps": 2,
           "st_pct": 6.0
+        },
+        {
+          "week": 14,
+          "team": "CHI",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 66,
+          "defense_pct": 85.0,
+          "st_snaps": 5,
+          "st_pct": 18.0
         }
       ]
     },
@@ -7128,12 +7480,12 @@
         }
       ],
       "pfr_id": "PittKy00",
-      "snaps": 48,
-      "pct": 74.0,
-      "avg_3wk": 78.0,
-      "season_avg": 64.1,
-      "delta": -10.0,
-      "trend": -1,
+      "snaps": 42,
+      "pct": 78.0,
+      "avg_3wk": 78.7,
+      "season_avg": 65.2,
+      "delta": 4.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -7254,6 +7606,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "ATL",
+          "offense_snaps": 42,
+          "offense_pct": 78.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -7278,12 +7640,12 @@
         }
       ],
       "pfr_id": "CollNi00",
-      "snaps": 53,
-      "pct": 83.0,
-      "avg_3wk": 87.7,
-      "season_avg": 77.3,
-      "delta": -8.0,
-      "trend": -1,
+      "snaps": 74,
+      "pct": 90.0,
+      "avg_3wk": 88.0,
+      "season_avg": 78.5,
+      "delta": 7.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -7384,6 +7746,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "HOU",
+          "offense_snaps": 74,
+          "offense_pct": 90.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -7403,12 +7775,12 @@
         }
       ],
       "pfr_id": "BrowJi01",
-      "snaps": 63,
+      "snaps": 59,
       "pct": 100.0,
-      "avg_3wk": 74.7,
-      "season_avg": 86.5,
-      "delta": 37.0,
-      "trend": 1,
+      "avg_3wk": 87.7,
+      "season_avg": 87.5,
+      "delta": 0.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -7529,6 +7901,16 @@
           "defense_pct": 100.0,
           "st_snaps": 7,
           "st_pct": 27.0
+        },
+        {
+          "week": 14,
+          "team": "SF",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 59,
+          "defense_pct": 100.0,
+          "st_snaps": 7,
+          "st_pct": 26.0
         }
       ]
     },
@@ -7548,11 +7930,11 @@
         }
       ],
       "pfr_id": "HillDa04",
-      "snaps": 57,
+      "snaps": 62,
       "pct": 100.0,
-      "avg_3wk": 91.7,
-      "season_avg": 94.3,
-      "delta": 1.0,
+      "avg_3wk": 99.7,
+      "season_avg": 94.8,
+      "delta": 0.0,
       "trend": 0,
       "history": [
         {
@@ -7674,6 +8056,16 @@
           "defense_pct": 100.0,
           "st_snaps": 5,
           "st_pct": 18.0
+        },
+        {
+          "week": 14,
+          "team": "CIN",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 62,
+          "defense_pct": 100.0,
+          "st_snaps": 4,
+          "st_pct": 16.0
         }
       ]
     },
@@ -7693,12 +8085,12 @@
         }
       ],
       "pfr_id": "CiscAn00",
-      "snaps": 19,
-      "pct": 29.0,
-      "avg_3wk": 27.0,
-      "season_avg": 37.3,
-      "delta": -16.0,
-      "trend": -1,
+      "snaps": 44,
+      "pct": 65.0,
+      "avg_3wk": 46.3,
+      "season_avg": 39.6,
+      "delta": 36.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -7829,6 +8221,16 @@
           "defense_pct": 29.0,
           "st_snaps": 10,
           "st_pct": 32.0
+        },
+        {
+          "week": 14,
+          "team": "DET",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 44,
+          "defense_pct": 65.0,
+          "st_snaps": 13,
+          "st_pct": 50.0
         }
       ]
     },
@@ -7848,12 +8250,12 @@
         }
       ],
       "pfr_id": "RichAn03",
-      "snaps": 64,
+      "snaps": 78,
       "pct": 100.0,
-      "avg_3wk": 42.3,
-      "season_avg": 42.3,
-      "delta": 94.0,
-      "trend": 1,
+      "avg_3wk": 68.7,
+      "season_avg": 56.8,
+      "delta": 0.0,
+      "trend": 0,
       "history": [
         {
           "week": 8,
@@ -7884,6 +8286,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "IND",
+          "offense_snaps": 78,
+          "offense_pct": 100.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -7903,10 +8315,10 @@
         }
       ],
       "pfr_id": "FranZa00",
-      "snaps": 72,
+      "snaps": 65,
       "pct": 100.0,
-      "avg_3wk": 97.7,
-      "season_avg": 99.0,
+      "avg_3wk": 100.0,
+      "season_avg": 99.1,
       "delta": 0.0,
       "trend": 0,
       "history": [
@@ -7976,6 +8388,16 @@
           "offense_snaps": 0,
           "offense_pct": null,
           "defense_snaps": 72,
+          "defense_pct": 100.0,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "GB",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 65,
           "defense_pct": 100.0,
           "st_snaps": 0,
           "st_pct": null
@@ -8303,12 +8725,12 @@
         }
       ],
       "pfr_id": "JoneCh09",
-      "snaps": 39,
-      "pct": 74.0,
-      "avg_3wk": 72.7,
-      "season_avg": 71.7,
-      "delta": -9.0,
-      "trend": -1,
+      "snaps": 57,
+      "pct": 78.0,
+      "avg_3wk": 78.3,
+      "season_avg": 72.2,
+      "delta": 4.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -8427,6 +8849,16 @@
           "offense_pct": null,
           "defense_snaps": 39,
           "defense_pct": 74.0,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "KC",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 57,
+          "defense_pct": 78.0,
           "st_snaps": 0,
           "st_pct": null
         }
@@ -8608,12 +9040,12 @@
         }
       ],
       "pfr_id": "TaafMi00",
-      "snaps": 74,
-      "pct": 99.0,
-      "avg_3wk": 97.0,
-      "season_avg": 95.5,
-      "delta": 6.0,
-      "trend": 1,
+      "snaps": 58,
+      "pct": 97.0,
+      "avg_3wk": 96.3,
+      "season_avg": 95.6,
+      "delta": -2.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -8734,6 +9166,16 @@
           "defense_pct": 99.0,
           "st_snaps": 6,
           "st_pct": 23.0
+        },
+        {
+          "week": 14,
+          "team": "MIA",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 58,
+          "defense_pct": 97.0,
+          "st_snaps": 8,
+          "st_pct": 29.0
         }
       ]
     },
@@ -8754,11 +9196,11 @@
       ],
       "pfr_id": "HendCJ00",
       "snaps": 52,
-      "pct": 81.0,
-      "avg_3wk": 88.3,
-      "season_avg": 79.3,
-      "delta": -3.0,
-      "trend": 0,
+      "pct": 71.0,
+      "avg_3wk": 78.7,
+      "season_avg": 78.6,
+      "delta": -10.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -8867,6 +9309,16 @@
           "offense_pct": null,
           "defense_snaps": 52,
           "defense_pct": 81.0,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "ATL",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 52,
+          "defense_pct": 71.0,
           "st_snaps": 0,
           "st_pct": null
         }
@@ -9033,12 +9485,12 @@
         }
       ],
       "pfr_id": "BranZa00",
-      "snaps": 36,
-      "pct": 55.0,
-      "avg_3wk": 32.7,
-      "season_avg": 27.0,
-      "delta": 46.0,
-      "trend": 1,
+      "snaps": 32,
+      "pct": 59.0,
+      "avg_3wk": 41.0,
+      "season_avg": 30.2,
+      "delta": 4.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -9129,6 +9581,16 @@
           "defense_pct": null,
           "st_snaps": 3,
           "st_pct": 10.0
+        },
+        {
+          "week": 14,
+          "team": "ATL",
+          "offense_snaps": 32,
+          "offense_pct": 59.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 3,
+          "st_pct": 14.0
         }
       ]
     },
@@ -9158,11 +9620,11 @@
         }
       ],
       "pfr_id": "WillEv00",
-      "snaps": 70,
-      "pct": 97.0,
+      "snaps": 65,
+      "pct": 100.0,
       "avg_3wk": 99.0,
       "season_avg": 99.5,
-      "delta": -3.0,
+      "delta": 3.0,
       "trend": 0,
       "history": [
         {
@@ -9284,6 +9746,16 @@
           "defense_pct": 97.0,
           "st_snaps": 12,
           "st_pct": 36.0
+        },
+        {
+          "week": 14,
+          "team": "GB",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 65,
+          "defense_pct": 100.0,
+          "st_snaps": 13,
+          "st_pct": 42.0
         }
       ]
     },
@@ -9308,12 +9780,12 @@
         }
       ],
       "pfr_id": "WillSa01",
-      "snaps": 35,
-      "pct": 58.0,
-      "avg_3wk": 56.7,
-      "season_avg": 55.1,
-      "delta": -18.0,
-      "trend": -1,
+      "snaps": 40,
+      "pct": 63.0,
+      "avg_3wk": 65.7,
+      "season_avg": 56.1,
+      "delta": 5.0,
+      "trend": 1,
       "history": [
         {
           "week": 6,
@@ -9384,6 +9856,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "GB",
+          "offense_snaps": 40,
+          "offense_pct": 63.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -9408,10 +9890,10 @@
         }
       ],
       "pfr_id": "McFaMi01",
-      "snaps": 68,
+      "snaps": 51,
       "pct": 100.0,
-      "avg_3wk": 98.7,
-      "season_avg": 85.6,
+      "avg_3wk": 100.0,
+      "season_avg": 87.4,
       "delta": 0.0,
       "trend": 0,
       "history": [
@@ -9524,6 +10006,16 @@
           "defense_pct": 100.0,
           "st_snaps": 1,
           "st_pct": 4.0
+        },
+        {
+          "week": 14,
+          "team": "NYG",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 51,
+          "defense_pct": 100.0,
+          "st_snaps": 1,
+          "st_pct": 4.0
         }
       ]
     },
@@ -9548,12 +10040,12 @@
         }
       ],
       "pfr_id": "TeSlIs00",
-      "snaps": 45,
-      "pct": 70.0,
-      "avg_3wk": 56.3,
-      "season_avg": 57.0,
-      "delta": 11.0,
-      "trend": 1,
+      "snaps": 37,
+      "pct": 56.0,
+      "avg_3wk": 61.7,
+      "season_avg": 56.9,
+      "delta": -14.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -9674,6 +10166,16 @@
           "defense_pct": null,
           "st_snaps": 1,
           "st_pct": 3.0
+        },
+        {
+          "week": 14,
+          "team": "DET",
+          "offense_snaps": 37,
+          "offense_pct": 56.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 1,
+          "st_pct": 4.0
         }
       ]
     },
@@ -9698,12 +10200,12 @@
         }
       ],
       "pfr_id": "NewtJe00",
-      "snaps": 28,
-      "pct": 39.0,
-      "avg_3wk": 40.7,
-      "season_avg": 36.2,
-      "delta": -10.0,
-      "trend": -1,
+      "snaps": 39,
+      "pct": 48.0,
+      "avg_3wk": 45.3,
+      "season_avg": 38.2,
+      "delta": 9.0,
+      "trend": 1,
       "history": [
         {
           "week": 9,
@@ -9754,6 +10256,16 @@
           "defense_pct": 39.0,
           "st_snaps": 5,
           "st_pct": 17.0
+        },
+        {
+          "week": 14,
+          "team": "WAS",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 39,
+          "defense_pct": 48.0,
+          "st_snaps": 1,
+          "st_pct": 3.0
         }
       ]
     },
@@ -9778,10 +10290,10 @@
         }
       ],
       "pfr_id": "DennSi00",
-      "snaps": 0,
-      "pct": null,
-      "avg_3wk": 5.0,
-      "season_avg": 14.4,
+      "snaps": 1,
+      "pct": 2.0,
+      "avg_3wk": 3.5,
+      "season_avg": 12.9,
       "delta": null,
       "trend": 0,
       "history": [
@@ -9884,6 +10396,16 @@
           "defense_pct": null,
           "st_snaps": 11,
           "st_pct": 58.0
+        },
+        {
+          "week": 14,
+          "team": "TB",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 1,
+          "defense_pct": 2.0,
+          "st_snaps": 20,
+          "st_pct": 71.0
         }
       ]
     },
@@ -9908,11 +10430,11 @@
         }
       ],
       "pfr_id": "AdebPa00",
-      "snaps": 67,
-      "pct": 99.0,
-      "avg_3wk": 97.3,
-      "season_avg": 81.8,
-      "delta": -1.0,
+      "snaps": 51,
+      "pct": 100.0,
+      "avg_3wk": 99.7,
+      "season_avg": 84.8,
+      "delta": 1.0,
       "trend": 0,
       "history": [
         {
@@ -9972,6 +10494,16 @@
           "offense_pct": null,
           "defense_snaps": 67,
           "defense_pct": 99.0,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "NYG",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 51,
+          "defense_pct": 100.0,
           "st_snaps": 0,
           "st_pct": null
         }
@@ -10103,11 +10635,11 @@
         }
       ],
       "pfr_id": "RestXa00",
-      "snaps": 37,
-      "pct": 52.0,
-      "avg_3wk": 27.7,
-      "season_avg": 29.0,
-      "delta": 46.0,
+      "snaps": 45,
+      "pct": 66.0,
+      "avg_3wk": 41.3,
+      "season_avg": 36.4,
+      "delta": 14.0,
       "trend": 1,
       "history": [
         {
@@ -10159,6 +10691,16 @@
           "defense_pct": null,
           "st_snaps": 11,
           "st_pct": 37.0
+        },
+        {
+          "week": 14,
+          "team": "TEN",
+          "offense_snaps": 45,
+          "offense_pct": 66.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 9,
+          "st_pct": 35.0
         }
       ]
     },
@@ -10481,12 +11023,12 @@
         }
       ],
       "pfr_id": "KarlGe00",
-      "snaps": 42,
-      "pct": 79.0,
-      "avg_3wk": 73.3,
-      "season_avg": 80.6,
-      "delta": -1.0,
-      "trend": 0,
+      "snaps": 65,
+      "pct": 89.0,
+      "avg_3wk": 82.7,
+      "season_avg": 81.2,
+      "delta": 10.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -10607,6 +11149,16 @@
           "defense_pct": 79.0,
           "st_snaps": 3,
           "st_pct": 15.0
+        },
+        {
+          "week": 14,
+          "team": "KC",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 65,
+          "defense_pct": 89.0,
+          "st_snaps": 6,
+          "st_pct": 24.0
         }
       ]
     },
@@ -10626,12 +11178,12 @@
         }
       ],
       "pfr_id": "LloyDe00",
-      "snaps": 73,
-      "pct": 96.0,
-      "avg_3wk": 96.7,
-      "season_avg": 93.9,
-      "delta": 2.0,
-      "trend": 0,
+      "snaps": 19,
+      "pct": 34.0,
+      "avg_3wk": 74.7,
+      "season_avg": 88.9,
+      "delta": -62.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -10742,6 +11294,16 @@
           "defense_pct": 96.0,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "CAR",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 19,
+          "defense_pct": 34.0,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -10761,10 +11323,10 @@
         }
       ],
       "pfr_id": "FitzMi00",
-      "snaps": 73,
+      "snaps": 63,
       "pct": 100.0,
       "avg_3wk": 100.0,
-      "season_avg": 91.0,
+      "season_avg": 91.8,
       "delta": 0.0,
       "trend": 0,
       "history": [
@@ -10867,6 +11429,16 @@
           "defense_pct": 100.0,
           "st_snaps": 9,
           "st_pct": 29.0
+        },
+        {
+          "week": 14,
+          "team": "NYJ",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 63,
+          "defense_pct": 100.0,
+          "st_snaps": 11,
+          "st_pct": 31.0
         }
       ]
     },
@@ -10886,12 +11458,12 @@
         }
       ],
       "pfr_id": "AndrMa00",
-      "snaps": 32,
-      "pct": 52.0,
+      "snaps": 33,
+      "pct": 58.0,
       "avg_3wk": 57.3,
-      "season_avg": 61.7,
-      "delta": -10.0,
-      "trend": -1,
+      "season_avg": 61.4,
+      "delta": 6.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -11012,6 +11584,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "BAL",
+          "offense_snaps": 33,
+          "offense_pct": 58.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -11031,10 +11613,10 @@
         }
       ],
       "pfr_id": "BoltNi00",
-      "snaps": 53,
+      "snaps": 73,
       "pct": 100.0,
-      "avg_3wk": 89.3,
-      "season_avg": 95.8,
+      "avg_3wk": 100.0,
+      "season_avg": 96.2,
       "delta": 0.0,
       "trend": 0,
       "history": [
@@ -11157,6 +11739,16 @@
           "defense_pct": 100.0,
           "st_snaps": 3,
           "st_pct": 15.0
+        },
+        {
+          "week": 14,
+          "team": "KC",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 73,
+          "defense_pct": 100.0,
+          "st_snaps": 6,
+          "st_pct": 24.0
         }
       ]
     },
@@ -11505,12 +12097,12 @@
         }
       ],
       "pfr_id": "AlleCy00",
-      "snaps": 24,
-      "pct": 32.0,
-      "avg_3wk": 32.3,
-      "season_avg": 22.2,
-      "delta": -11.0,
-      "trend": -1,
+      "snaps": 32,
+      "pct": 52.0,
+      "avg_3wk": 42.3,
+      "season_avg": 24.5,
+      "delta": 20.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -11631,6 +12223,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "KC",
+          "offense_snaps": 32,
+          "offense_pct": 52.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 1,
+          "st_pct": 4.0
         }
       ]
     },
@@ -11655,12 +12257,12 @@
         }
       ],
       "pfr_id": "ReavJe00",
-      "snaps": 71,
-      "pct": 100.0,
-      "avg_3wk": 90.3,
-      "season_avg": 87.6,
-      "delta": 29.0,
-      "trend": 1,
+      "snaps": 73,
+      "pct": 89.0,
+      "avg_3wk": 86.7,
+      "season_avg": 87.7,
+      "delta": -11.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -11781,6 +12383,16 @@
           "defense_pct": 100.0,
           "st_snaps": 11,
           "st_pct": 37.0
+        },
+        {
+          "week": 14,
+          "team": "WAS",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 73,
+          "defense_pct": 89.0,
+          "st_snaps": 11,
+          "st_pct": 38.0
         }
       ]
     },
@@ -11800,10 +12412,10 @@
         }
       ],
       "pfr_id": "PitrJa00",
-      "snaps": 61,
+      "snaps": 57,
       "pct": 100.0,
       "avg_3wk": 100.0,
-      "season_avg": 95.6,
+      "season_avg": 96.0,
       "delta": 0.0,
       "trend": 0,
       "history": [
@@ -11906,6 +12518,16 @@
           "defense_pct": 100.0,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "HOU",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 57,
+          "defense_pct": 100.0,
+          "st_snaps": 2,
+          "st_pct": 7.0
         }
       ]
     },
@@ -11925,12 +12547,12 @@
         }
       ],
       "pfr_id": "HenrDe00",
-      "snaps": 35,
-      "pct": 56.0,
-      "avg_3wk": 53.3,
-      "season_avg": 54.6,
-      "delta": 7.0,
-      "trend": 1,
+      "snaps": 33,
+      "pct": 58.0,
+      "avg_3wk": 54.3,
+      "season_avg": 54.8,
+      "delta": 2.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -12051,6 +12673,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "BAL",
+          "offense_snaps": 33,
+          "offense_pct": 58.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -12070,11 +12702,11 @@
         }
       ],
       "pfr_id": "BostDe00",
-      "snaps": 26,
-      "pct": 46.0,
-      "avg_3wk": 74.7,
-      "season_avg": 86.0,
-      "delta": -39.0,
+      "snaps": 17,
+      "pct": 23.0,
+      "avg_3wk": 51.3,
+      "season_avg": 80.8,
+      "delta": -23.0,
       "trend": -1,
       "history": [
         {
@@ -12186,6 +12818,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "CLE",
+          "offense_snaps": 17,
+          "offense_pct": 23.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -12205,11 +12847,11 @@
         }
       ],
       "pfr_id": "BranBr00",
-      "snaps": 64,
-      "pct": 98.0,
-      "avg_3wk": 98.0,
-      "season_avg": 86.3,
-      "delta": 1.0,
+      "snaps": 68,
+      "pct": 100.0,
+      "avg_3wk": 98.3,
+      "season_avg": 88.0,
+      "delta": 2.0,
       "trend": 0,
       "history": [
         {
@@ -12281,6 +12923,16 @@
           "defense_pct": 98.0,
           "st_snaps": 2,
           "st_pct": 6.0
+        },
+        {
+          "week": 14,
+          "team": "DET",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 68,
+          "defense_pct": 100.0,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -12300,12 +12952,12 @@
         }
       ],
       "pfr_id": "GillAs00",
-      "snaps": 44,
-      "pct": 83.0,
-      "avg_3wk": 82.0,
-      "season_avg": 60.9,
-      "delta": 6.0,
-      "trend": 1,
+      "snaps": 60,
+      "pct": 82.0,
+      "avg_3wk": 80.7,
+      "season_avg": 62.5,
+      "delta": -1.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -12426,6 +13078,16 @@
           "defense_pct": 83.0,
           "st_snaps": 3,
           "st_pct": 15.0
+        },
+        {
+          "week": 14,
+          "team": "KC",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 60,
+          "defense_pct": 82.0,
+          "st_snaps": 6,
+          "st_pct": 24.0
         }
       ]
     },
@@ -12445,12 +13107,12 @@
         }
       ],
       "pfr_id": "RattSp00",
-      "snaps": 72,
+      "snaps": 56,
       "pct": 100.0,
-      "avg_3wk": 37.7,
-      "season_avg": 37.7,
-      "delta": 90.0,
-      "trend": 1,
+      "avg_3wk": 70.0,
+      "season_avg": 53.2,
+      "delta": 0.0,
+      "trend": 0,
       "history": [
         {
           "week": 6,
@@ -12481,6 +13143,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "NO",
+          "offense_snaps": 56,
+          "offense_pct": 100.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -12500,11 +13172,11 @@
         }
       ],
       "pfr_id": "JohnJa13",
-      "snaps": 66,
+      "snaps": 78,
       "pct": 100.0,
-      "avg_3wk": 97.7,
-      "season_avg": 97.5,
-      "delta": 4.0,
+      "avg_3wk": 98.7,
+      "season_avg": 97.7,
+      "delta": 0.0,
       "trend": 0,
       "history": [
         {
@@ -12623,6 +13295,16 @@
           "offense_snaps": 0,
           "offense_pct": null,
           "defense_snaps": 66,
+          "defense_pct": 100.0,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "CHI",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 78,
           "defense_pct": 100.0,
           "st_snaps": 0,
           "st_pct": null
@@ -12899,11 +13581,11 @@
         }
       ],
       "pfr_id": "McCoLa00",
-      "snaps": 42,
+      "snaps": 45,
       "pct": 78.0,
       "avg_3wk": 77.7,
-      "season_avg": 61.3,
-      "delta": 1.0,
+      "season_avg": 63.0,
+      "delta": 0.0,
       "trend": 0,
       "history": [
         {
@@ -12995,6 +13677,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "LAC",
+          "offense_snaps": 45,
+          "offense_pct": 78.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 1,
+          "st_pct": 4.0
         }
       ]
     },
@@ -13285,11 +13977,11 @@
       ],
       "pfr_id": "WonnDJ00",
       "snaps": 57,
-      "pct": 88.0,
-      "avg_3wk": 78.0,
-      "season_avg": 61.3,
-      "delta": 17.0,
-      "trend": 1,
+      "pct": 84.0,
+      "avg_3wk": 81.0,
+      "season_avg": 63.4,
+      "delta": -4.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -13390,6 +14082,16 @@
           "defense_pct": 88.0,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "DET",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 57,
+          "defense_pct": 84.0,
+          "st_snaps": 4,
+          "st_pct": 15.0
         }
       ]
     },
@@ -13409,11 +14111,11 @@
         }
       ],
       "pfr_id": "FannHa00",
-      "snaps": 47,
-      "pct": 82.0,
-      "avg_3wk": 84.7,
-      "season_avg": 86.0,
-      "delta": -3.0,
+      "snaps": 61,
+      "pct": 84.0,
+      "avg_3wk": 83.7,
+      "season_avg": 85.8,
+      "delta": 2.0,
       "trend": 0,
       "history": [
         {
@@ -13535,6 +14237,16 @@
           "defense_pct": null,
           "st_snaps": 1,
           "st_pct": 4.0
+        },
+        {
+          "week": 14,
+          "team": "CLE",
+          "offense_snaps": 61,
+          "offense_pct": 84.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 1,
+          "st_pct": 5.0
         }
       ]
     },
@@ -13554,12 +14266,12 @@
         }
       ],
       "pfr_id": "PurdBr00",
-      "snaps": 68,
+      "snaps": 62,
       "pct": 100.0,
       "avg_3wk": 96.3,
-      "season_avg": 96.9,
-      "delta": 11.0,
-      "trend": 1,
+      "season_avg": 97.2,
+      "delta": 0.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -13670,6 +14382,16 @@
           "defense_pct": null,
           "st_snaps": 0,
           "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "SF",
+          "offense_snaps": 62,
+          "offense_pct": 100.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -13689,12 +14411,12 @@
         }
       ],
       "pfr_id": "CartAb00",
-      "snaps": 51,
-      "pct": 80.0,
-      "avg_3wk": 82.0,
-      "season_avg": 85.5,
-      "delta": 4.0,
-      "trend": 0,
+      "snaps": 44,
+      "pct": 86.0,
+      "avg_3wk": 80.7,
+      "season_avg": 85.6,
+      "delta": 6.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -13803,6 +14525,16 @@
           "offense_pct": null,
           "defense_snaps": 51,
           "defense_pct": 80.0,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "NYG",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 44,
+          "defense_pct": 86.0,
           "st_snaps": 0,
           "st_pct": null
         }
@@ -13959,11 +14691,11 @@
         }
       ],
       "pfr_id": "EnagKi00",
-      "snaps": 47,
-      "pct": 64.0,
-      "avg_3wk": 61.3,
-      "season_avg": 69.8,
-      "delta": 2.0,
+      "snaps": 41,
+      "pct": 65.0,
+      "avg_3wk": 63.7,
+      "season_avg": 69.4,
+      "delta": 1.0,
       "trend": 0,
       "history": [
         {
@@ -14075,6 +14807,16 @@
           "defense_pct": 64.0,
           "st_snaps": 2,
           "st_pct": 6.0
+        },
+        {
+          "week": 14,
+          "team": "NYJ",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 41,
+          "defense_pct": 65.0,
+          "st_snaps": 3,
+          "st_pct": 8.0
         }
       ]
     },
@@ -14094,12 +14836,12 @@
         }
       ],
       "pfr_id": "ParrJa01",
-      "snaps": 54,
-      "pct": 100.0,
-      "avg_3wk": 68.3,
-      "season_avg": 84.2,
-      "delta": 5.0,
-      "trend": 1,
+      "snaps": 56,
+      "pct": 98.0,
+      "avg_3wk": 97.7,
+      "season_avg": 85.3,
+      "delta": -2.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -14210,6 +14952,16 @@
           "defense_pct": 100.0,
           "st_snaps": 4,
           "st_pct": 21.0
+        },
+        {
+          "week": 14,
+          "team": "TB",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 56,
+          "defense_pct": 98.0,
+          "st_snaps": 6,
+          "st_pct": 21.0
         }
       ]
     },
@@ -14229,12 +14981,12 @@
         }
       ],
       "pfr_id": "MartJa02",
-      "snaps": 40,
-      "pct": 75.0,
-      "avg_3wk": 64.7,
-      "season_avg": 60.5,
-      "delta": 14.0,
-      "trend": 1,
+      "snaps": 43,
+      "pct": 65.0,
+      "avg_3wk": 67.0,
+      "season_avg": 60.8,
+      "delta": -10.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -14355,6 +15107,16 @@
           "defense_pct": 75.0,
           "st_snaps": 4,
           "st_pct": 13.0
+        },
+        {
+          "week": 14,
+          "team": "TEN",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 43,
+          "defense_pct": 65.0,
+          "st_snaps": 5,
+          "st_pct": 19.0
         }
       ]
     },
@@ -14374,12 +15136,12 @@
         }
       ],
       "pfr_id": "FiskBr00",
-      "snaps": 49,
-      "pct": 64.0,
-      "avg_3wk": 60.0,
-      "season_avg": 58.8,
-      "delta": 5.0,
-      "trend": 1,
+      "snaps": 32,
+      "pct": 52.0,
+      "avg_3wk": 58.3,
+      "season_avg": 58.3,
+      "delta": -12.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -14500,6 +15262,16 @@
           "defense_pct": 64.0,
           "st_snaps": 4,
           "st_pct": 20.0
+        },
+        {
+          "week": 14,
+          "team": "LA",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 32,
+          "defense_pct": 52.0,
+          "st_snaps": 6,
+          "st_pct": 22.0
         }
       ]
     },
