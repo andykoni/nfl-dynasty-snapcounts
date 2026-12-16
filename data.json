@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 14,
-  "updated_at": "2026-12-15T05:52:28Z",
+  "updated_at": "2026-12-16T04:00:02Z",
   "status": "Live data",
   "leagues": [
     "EGS PRO",
@@ -36,12 +36,12 @@
         }
       ],
       "pfr_id": "MeyeJa01",
-      "snaps": 61,
-      "pct": 92.0,
-      "avg_3wk": 87.7,
-      "season_avg": 78.7,
-      "delta": 4.0,
-      "trend": 0,
+      "snaps": 50,
+      "pct": 78.0,
+      "avg_3wk": 86.0,
+      "season_avg": 78.6,
+      "delta": -14.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -158,6 +158,16 @@
           "team": "JAX",
           "offense_snaps": 61,
           "offense_pct": 92.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 14,
+          "team": "JAX",
+          "offense_snaps": 50,
+          "offense_pct": 78.0,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 0,
@@ -661,12 +671,12 @@
         }
       ],
       "pfr_id": "WilsPa00",
-      "snaps": 59,
-      "pct": 92.0,
-      "avg_3wk": 89.3,
-      "season_avg": 87.2,
-      "delta": -1.0,
-      "trend": 0,
+      "snaps": 62,
+      "pct": 97.0,
+      "avg_3wk": 94.0,
+      "season_avg": 88.0,
+      "delta": 5.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -787,6 +797,16 @@
           "defense_pct": 92.0,
           "st_snaps": 3,
           "st_pct": 17.0
+        },
+        {
+          "week": 14,
+          "team": "PIT",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 62,
+          "defense_pct": 97.0,
+          "st_snaps": 2,
+          "st_pct": 9.0
         }
       ]
     },
@@ -1296,11 +1316,11 @@
         }
       ],
       "pfr_id": "WashDa03",
-      "snaps": 40,
-      "pct": 66.0,
-      "avg_3wk": 67.0,
-      "season_avg": 63.9,
-      "delta": -11.0,
+      "snaps": 31,
+      "pct": 54.0,
+      "avg_3wk": 65.7,
+      "season_avg": 63.2,
+      "delta": -12.0,
       "trend": -1,
       "history": [
         {
@@ -1422,6 +1442,16 @@
           "defense_pct": null,
           "st_snaps": 3,
           "st_pct": 17.0
+        },
+        {
+          "week": 14,
+          "team": "PIT",
+          "offense_snaps": 31,
+          "offense_pct": 54.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 3,
+          "st_pct": 14.0
         }
       ]
     },
@@ -1901,12 +1931,12 @@
         }
       ],
       "pfr_id": "WalkTr03",
-      "snaps": 52,
-      "pct": 81.0,
-      "avg_3wk": 83.3,
-      "season_avg": 77.9,
-      "delta": 5.0,
-      "trend": 1,
+      "snaps": 44,
+      "pct": 77.0,
+      "avg_3wk": 78.0,
+      "season_avg": 77.8,
+      "delta": -4.0,
+      "trend": 0,
       "history": [
         {
           "week": 1,
@@ -2027,6 +2057,16 @@
           "defense_pct": 81.0,
           "st_snaps": 7,
           "st_pct": 23.0
+        },
+        {
+          "week": 14,
+          "team": "JAX",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 44,
+          "defense_pct": 77.0,
+          "st_snaps": 3,
+          "st_pct": 14.0
         }
       ]
     },
