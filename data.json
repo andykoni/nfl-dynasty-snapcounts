@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "week": 14,
-  "updated_at": "2026-12-17T15:30:01Z",
+  "week": 15,
+  "updated_at": "2026-12-18T15:29:36Z",
   "status": "Live data",
   "leagues": [
     "EGS PRO",
@@ -7855,12 +7855,12 @@
         }
       ],
       "pfr_id": "BrowJi01",
-      "snaps": 59,
-      "pct": 100.0,
-      "avg_3wk": 87.7,
-      "season_avg": 87.5,
-      "delta": 0.0,
-      "trend": 0,
+      "snaps": 56,
+      "pct": 79.0,
+      "avg_3wk": 93.0,
+      "season_avg": 86.9,
+      "delta": -21.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -7991,6 +7991,16 @@
           "defense_pct": 100.0,
           "st_snaps": 7,
           "st_pct": 26.0
+        },
+        {
+          "week": 15,
+          "team": "SF",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 56,
+          "defense_pct": 79.0,
+          "st_snaps": 6,
+          "st_pct": 22.0
         }
       ]
     },
@@ -13571,12 +13581,12 @@
         }
       ],
       "pfr_id": "McCoLa00",
-      "snaps": 45,
-      "pct": 78.0,
-      "avg_3wk": 77.7,
-      "season_avg": 63.0,
-      "delta": 0.0,
-      "trend": 0,
+      "snaps": 61,
+      "pct": 86.0,
+      "avg_3wk": 80.7,
+      "season_avg": 65.1,
+      "delta": 8.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -13677,6 +13687,16 @@
           "defense_pct": null,
           "st_snaps": 1,
           "st_pct": 4.0
+        },
+        {
+          "week": 15,
+          "team": "LAC",
+          "offense_snaps": 61,
+          "offense_pct": 86.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
         }
       ]
     },
@@ -14256,12 +14276,12 @@
         }
       ],
       "pfr_id": "PurdBr00",
-      "snaps": 62,
-      "pct": 100.0,
-      "avg_3wk": 96.3,
-      "season_avg": 97.2,
-      "delta": 0.0,
-      "trend": 0,
+      "snaps": 66,
+      "pct": 92.0,
+      "avg_3wk": 97.3,
+      "season_avg": 96.8,
+      "delta": -8.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -14378,6 +14398,16 @@
           "team": "SF",
           "offense_snaps": 62,
           "offense_pct": 100.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 15,
+          "team": "SF",
+          "offense_snaps": 66,
+          "offense_pct": 92.0,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 0,
@@ -15281,12 +15311,12 @@
         }
       ],
       "pfr_id": "MurpCa00",
-      "snaps": 41,
-      "pct": 48.0,
-      "avg_3wk": 38.3,
-      "season_avg": 27.6,
-      "delta": 25.0,
-      "trend": 1,
+      "snaps": 19,
+      "pct": 26.0,
+      "avg_3wk": 32.3,
+      "season_avg": 27.4,
+      "delta": -22.0,
+      "trend": -1,
       "history": [
         {
           "week": 3,
@@ -15387,6 +15417,16 @@
           "defense_pct": 48.0,
           "st_snaps": 20,
           "st_pct": 80.0
+        },
+        {
+          "week": 15,
+          "team": "LAC",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 19,
+          "defense_pct": 26.0,
+          "st_snaps": 23,
+          "st_pct": 85.0
         }
       ]
     },
