@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 15,
-  "updated_at": "2026-12-18T15:29:36Z",
+  "updated_at": "2026-12-19T14:48:52Z",
   "status": "Live data",
   "leagues": [
     "EGS PRO",
@@ -2542,7 +2542,7 @@
         },
         {
           "league": "EGS SIM",
-          "status": "ROSTER"
+          "status": "INJURED_RESERVE"
         }
       ],
       "pfr_id": "HendTr00",
@@ -5163,7 +5163,7 @@
         },
         {
           "league": "EGS SIM",
-          "status": "INJURED_RESERVE"
+          "status": "ROSTER"
         },
         {
           "league": "EGS SFX",
