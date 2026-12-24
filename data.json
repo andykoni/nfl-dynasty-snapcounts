@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 15,
-  "updated_at": "2026-12-23T16:06:28Z",
+  "updated_at": "2026-12-24T16:00:26Z",
   "status": "Live data",
   "leagues": [
     "EGS PRO",
@@ -16106,11 +16106,11 @@
       ]
     },
     {
-      "player_id": "16440",
-      "player": "Caleb Murphy",
+      "player_id": "16669",
+      "player": "Jaylan Ford",
       "position": "LB",
       "unit": "IDP",
-      "team": "LAC",
+      "team": "NO",
       "leagues": [
         "MLS Dynasty League"
       ],
@@ -16120,123 +16120,83 @@
           "status": "ROSTER"
         }
       ],
-      "pfr_id": "MurpCa00",
-      "snaps": 19,
-      "pct": 26.0,
-      "avg_3wk": 32.3,
-      "season_avg": 27.4,
-      "delta": -22.0,
-      "trend": -1,
+      "pfr_id": "FordJa02",
+      "snaps": 49,
+      "pct": 71.0,
+      "avg_3wk": 71.0,
+      "season_avg": 40.5,
+      "delta": null,
+      "trend": 0,
       "history": [
         {
-          "week": 3,
-          "team": "LAC",
+          "week": 5,
+          "team": "NO",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 20,
+          "st_pct": 91.0
+        },
+        {
+          "week": 6,
+          "team": "NO",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 8,
+          "defense_pct": 10.0,
+          "st_snaps": 28,
+          "st_pct": 80.0
+        },
+        {
+          "week": 7,
+          "team": "NO",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 15,
+          "st_pct": 79.0
+        },
+        {
+          "week": 11,
+          "team": "NO",
+          "offense_snaps": 0,
+          "offense_pct": null,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 19,
+          "st_pct": 83.0
+        },
+        {
+          "week": 12,
+          "team": "NO",
           "offense_snaps": 0,
           "offense_pct": null,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 16,
-          "st_pct": 70.0
-        },
-        {
-          "week": 4,
-          "team": "LAC",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 23,
-          "st_pct": 66.0
-        },
-        {
-          "week": 6,
-          "team": "LAC",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 15,
-          "st_pct": 62.0
-        },
-        {
-          "week": 8,
-          "team": "LAC",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 5,
-          "defense_pct": 9.0,
-          "st_snaps": 19,
-          "st_pct": 76.0
-        },
-        {
-          "week": 9,
-          "team": "LAC",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 21,
-          "defense_pct": 30.0,
-          "st_snaps": 22,
-          "st_pct": 65.0
-        },
-        {
-          "week": 10,
-          "team": "LAC",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 11,
-          "defense_pct": 16.0,
-          "st_snaps": 25,
-          "st_pct": 83.0
-        },
-        {
-          "week": 11,
-          "team": "LAC",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 14,
-          "defense_pct": 23.0,
-          "st_snaps": 15,
-          "st_pct": 71.0
-        },
-        {
-          "week": 12,
-          "team": "LAC",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 25,
-          "defense_pct": 44.0,
-          "st_snaps": 24,
-          "st_pct": 92.0
-        },
-        {
-          "week": 13,
-          "team": "LAC",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 16,
-          "defense_pct": 23.0,
-          "st_snaps": 15,
-          "st_pct": 79.0
+          "st_pct": 89.0
         },
         {
           "week": 14,
-          "team": "LAC",
+          "team": "NO",
           "offense_snaps": 0,
           "offense_pct": null,
-          "defense_snaps": 41,
-          "defense_pct": 48.0,
-          "st_snaps": 20,
-          "st_pct": 80.0
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 29,
+          "st_pct": 83.0
         },
         {
           "week": 15,
-          "team": "LAC",
+          "team": "NO",
           "offense_snaps": 0,
           "offense_pct": null,
-          "defense_snaps": 19,
-          "defense_pct": 26.0,
-          "st_snaps": 23,
-          "st_pct": 85.0
+          "defense_snaps": 49,
+          "defense_pct": 71.0,
+          "st_snaps": 18,
+          "st_pct": 64.0
         }
       ]
     },
