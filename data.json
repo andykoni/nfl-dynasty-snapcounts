@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 16,
-  "updated_at": "2026-12-30T18:12:01Z",
+  "updated_at": "2026-12-31T16:53:12Z",
   "status": "Live data",
   "leagues": [
     "EGS PRO",
@@ -16721,11 +16721,11 @@
       ]
     },
     {
-      "player_id": "16669",
-      "player": "Jaylan Ford",
+      "player_id": "17851",
+      "player": "West Weeks",
       "position": "LB",
       "unit": "IDP",
-      "team": "NO",
+      "team": "IND",
       "leagues": [
         "MLS Dynasty League"
       ],
@@ -16735,93 +16735,73 @@
           "status": "ROSTER"
         }
       ],
-      "pfr_id": "FordJa02",
-      "snaps": 0,
-      "pct": null,
-      "avg_3wk": 71.0,
-      "season_avg": 40.5,
-      "delta": null,
-      "trend": 0,
+      "pfr_id": "WeekWe00",
+      "snaps": 46,
+      "pct": 75.0,
+      "avg_3wk": 53.5,
+      "season_avg": 53.5,
+      "delta": 43.0,
+      "trend": 1,
       "history": [
         {
-          "week": 5,
-          "team": "NO",
+          "week": 10,
+          "team": "IND",
           "offense_snaps": 0,
           "offense_pct": null,
           "defense_snaps": 0,
           "defense_pct": null,
-          "st_snaps": 20,
-          "st_pct": 91.0
-        },
-        {
-          "week": 6,
-          "team": "NO",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 8,
-          "defense_pct": 10.0,
-          "st_snaps": 28,
-          "st_pct": 80.0
-        },
-        {
-          "week": 7,
-          "team": "NO",
-          "offense_snaps": 0,
-          "offense_pct": null,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 15,
-          "st_pct": 79.0
+          "st_snaps": 7,
+          "st_pct": 25.0
         },
         {
           "week": 11,
-          "team": "NO",
+          "team": "IND",
           "offense_snaps": 0,
           "offense_pct": null,
           "defense_snaps": 0,
           "defense_pct": null,
-          "st_snaps": 19,
-          "st_pct": 83.0
+          "st_snaps": 8,
+          "st_pct": 38.0
         },
         {
           "week": 12,
-          "team": "NO",
+          "team": "IND",
           "offense_snaps": 0,
           "offense_pct": null,
           "defense_snaps": 0,
           "defense_pct": null,
-          "st_snaps": 16,
-          "st_pct": 89.0
+          "st_snaps": 10,
+          "st_pct": 29.0
         },
         {
           "week": 14,
-          "team": "NO",
+          "team": "IND",
           "offense_snaps": 0,
           "offense_pct": null,
           "defense_snaps": 0,
           "defense_pct": null,
-          "st_snaps": 29,
-          "st_pct": 83.0
+          "st_snaps": 11,
+          "st_pct": 52.0
         },
         {
           "week": 15,
-          "team": "NO",
+          "team": "IND",
           "offense_snaps": 0,
           "offense_pct": null,
-          "defense_snaps": 49,
-          "defense_pct": 71.0,
-          "st_snaps": 18,
-          "st_pct": 64.0
+          "defense_snaps": 23,
+          "defense_pct": 32.0,
+          "st_snaps": 11,
+          "st_pct": 39.0
         },
         {
           "week": 16,
-          "team": "NO",
+          "team": "IND",
           "offense_snaps": 0,
           "offense_pct": null,
-          "defense_snaps": 0,
-          "defense_pct": null,
-          "st_snaps": 24,
-          "st_pct": 77.0
+          "defense_snaps": 46,
+          "defense_pct": 75.0,
+          "st_snaps": 11,
+          "st_pct": 41.0
         }
       ]
     },
