@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "week": 16,
-  "updated_at": "2026-12-31T16:53:12Z",
+  "week": 17,
+  "updated_at": "2027-01-01T16:59:42Z",
   "status": "Live data",
   "leagues": [
     "EGS PRO",
@@ -1996,12 +1996,12 @@
         }
       ],
       "pfr_id": "BurrJo01",
-      "snaps": 54,
-      "pct": 89.0,
+      "snaps": 77,
+      "pct": 100.0,
       "avg_3wk": 93.0,
-      "season_avg": 97.3,
-      "delta": -1.0,
-      "trend": 0,
+      "season_avg": 97.5,
+      "delta": 11.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -2148,6 +2148,16 @@
           "team": "CIN",
           "offense_snaps": 54,
           "offense_pct": 89.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 17,
+          "team": "CIN",
+          "offense_snaps": 77,
+          "offense_pct": 100.0,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 0,
@@ -5586,11 +5596,11 @@
         }
       ],
       "pfr_id": "MeyeDo00",
-      "snaps": 19,
-      "pct": 31.0,
-      "avg_3wk": 28.0,
-      "season_avg": 38.2,
-      "delta": 4.0,
+      "snaps": 23,
+      "pct": 30.0,
+      "avg_3wk": 29.3,
+      "season_avg": 37.7,
+      "delta": -1.0,
       "trend": 0,
       "history": [
         {
@@ -5742,6 +5752,16 @@
           "defense_pct": null,
           "st_snaps": 5,
           "st_pct": 19.0
+        },
+        {
+          "week": 17,
+          "team": "CIN",
+          "offense_snaps": 23,
+          "offense_pct": 30.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 9,
+          "st_pct": 27.0
         }
       ]
     },
@@ -5767,7 +5787,7 @@
         },
         {
           "league": "EGS SFX",
-          "status": "INJURED_RESERVE"
+          "status": "ROSTER"
         }
       ],
       "pfr_id": "PachIs00",
@@ -7296,7 +7316,7 @@
         },
         {
           "league": "EGS SFX",
-          "status": "ROSTER"
+          "status": "INJURED_RESERVE"
         }
       ],
       "pfr_id": "ShouTy00",
@@ -12463,12 +12483,12 @@
         }
       ],
       "pfr_id": "AndrMa00",
-      "snaps": 52,
-      "pct": 65.0,
-      "avg_3wk": 63.0,
-      "season_avg": 61.9,
-      "delta": -1.0,
-      "trend": 0,
+      "snaps": 29,
+      "pct": 45.0,
+      "avg_3wk": 58.7,
+      "season_avg": 60.9,
+      "delta": -20.0,
+      "trend": -1,
       "history": [
         {
           "week": 1,
@@ -12615,6 +12635,16 @@
           "team": "BAL",
           "offense_snaps": 52,
           "offense_pct": 65.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 17,
+          "team": "BAL",
+          "offense_snaps": 29,
+          "offense_pct": 45.0,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 0,
@@ -13693,11 +13723,11 @@
       ],
       "pfr_id": "HenrDe00",
       "snaps": 37,
-      "pct": 46.0,
-      "avg_3wk": 52.0,
-      "season_avg": 54.1,
-      "delta": -6.0,
-      "trend": -1,
+      "pct": 57.0,
+      "avg_3wk": 51.7,
+      "season_avg": 54.2,
+      "delta": 11.0,
+      "trend": 1,
       "history": [
         {
           "week": 1,
@@ -13844,6 +13874,16 @@
           "team": "BAL",
           "offense_snaps": 37,
           "offense_pct": 46.0,
+          "defense_snaps": 0,
+          "defense_pct": null,
+          "st_snaps": 0,
+          "st_pct": null
+        },
+        {
+          "week": 17,
+          "team": "BAL",
+          "offense_snaps": 37,
+          "offense_pct": 57.0,
           "defense_snaps": 0,
           "defense_pct": null,
           "st_snaps": 0,
